@@ -1,65 +1,91 @@
 {
-  "date": "2026-11-28T11:55:23.213013+00:00",
-  "total": 4,
+  "date": "2026-11-28T14:24:50.577539+00:00",
+  "total": 51,
   "sources": [
     {
       "name": "Visit Lazio",
       "found": 0,
+      "pages": 24,
+      "structured": 412,
+      "rejected": 412,
       "errors": []
     },
     {
       "name": "DiZona",
-      "found": 4,
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
       "errors": []
     },
     {
       "name": "Lazio Nascosto",
       "found": 0,
-      "errors": []
+      "pages": 24,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
     },
     {
       "name": "Lazio Eventi",
-      "found": 0,
+      "found": 19,
+      "pages": 24,
+      "structured": 27,
+      "rejected": 0,
       "errors": []
     },
     {
       "name": "Sagre Lazio",
       "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
       "errors": [
-        "robots.txt non consente accesso"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
       "name": "Virgilio Roma",
       "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
       "errors": [
         "HTTP Error 403: Forbidden"
       ]
     },
     {
       "name": "Sagr.it",
-      "found": 0,
-      "errors": [
-        "robots.txt non consente accesso"
-      ]
+      "found": 6,
+      "pages": 24,
+      "structured": 6,
+      "rejected": 0,
+      "errors": []
     },
     {
       "name": "Sagre Autentiche",
-      "found": 0,
-      "errors": [
-        "robots.txt non consente accesso"
-      ]
+      "found": 22,
+      "pages": 24,
+      "structured": 22,
+      "rejected": 0,
+      "errors": []
     },
     {
       "name": "Sagriamo",
       "found": 0,
-      "errors": [
-        "robots.txt non consente accesso"
-      ]
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
     },
     {
       "name": "AssoSagre",
       "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
@@ -67,6 +93,9 @@
     {
       "name": "Sagritaly",
       "found": 0,
+      "pages": 24,
+      "structured": 9,
+      "rejected": 9,
       "errors": []
     }
   ]
