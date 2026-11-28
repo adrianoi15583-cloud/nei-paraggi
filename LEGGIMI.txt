@@ -1,1 +1,4 @@
-Nei Paraggi v0.2. Sostituire i file nella root del repository. Eventi dimostrativi; font online con fallback Georgia.
+Nei Paraggi v0.3 - integrazione sperimentale.
+Caricare i file e le cartelle nella radice del repository. La cartella .github deve essere inclusa. Se non appare, creare .github/workflows/aggiorna.yml tramite Add file > Create new file.
+Actions > Aggiorna calendario > Run workflow. Controllare aggiornamento.json. Cron 04 UTC (05 inverno, 06 estate). Il token automatico GitHub Actions non richiede token personale, ma i commit con GITHUB_TOKEN non attivano normalmente la pubblicazione Pages da branch: configurare il deploy Pages tramite Actions o pubblicare manualmente dopo il test.
+Raccolta sperimentale solo JSON-LD Event, non adattatori specifici. Nessuna locandina copiata. Nessuna verifica live effettuata. Calendario inizialmente vuoto. Controllare condizioni di utilizzo prima di attivare la raccolta. Coordinate mancanti escluse dalla mappa. Nessuna garanzia di copertura o rilevamento annullamenti.

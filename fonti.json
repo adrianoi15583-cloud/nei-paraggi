@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Visit Lazio",
+    "url": "https://www.visitlazio.com/",
+    "region": "Lazio"
+  },
+  {
+    "name": "DiZona",
+    "url": "https://www.dizona.it/roma/eventi",
+    "region": "Lazio"
+  },
+  {
+    "name": "Lazio Nascosto",
+    "url": "https://www.lazionascosto.it/eventi-lazio/",
+    "region": "Lazio"
+  },
+  {
+    "name": "Lazio Eventi",
+    "url": "https://lazioeventi.com/eventi",
+    "region": "Lazio"
+  },
+  {
+    "name": "Sagre Lazio",
+    "url": "https://www.sagrelazio.it/",
+    "region": "Lazio"
+  },
+  {
+    "name": "Virgilio Roma",
+    "url": "https://www.virgilio.it/italia/roma/",
+    "region": "Lazio"
+  },
+  {
+    "name": "Sagr.it",
+    "url": "https://sagr.it/"
+  },
+  {
+    "name": "Sagre Autentiche",
+    "url": "https://sagreautentiche.it/"
+  },
+  {
+    "name": "Sagriamo",
+    "url": "https://www.sagriamo.it/"
+  },
+  {
+    "name": "AssoSagre",
+    "url": "https://www.assosagre.it/calendario_sagre.php?id_regioni=0&id_province=0&data=all"
+  },
+  {
+    "name": "Sagritaly",
+    "url": "https://sagritaly.com/"
+  }
+]
