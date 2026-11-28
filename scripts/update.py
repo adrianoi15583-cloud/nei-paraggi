@@ -3,13 +3,17 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 TODAY=dt.datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
-UA='NeiParaggiCalendar/0.3'
+UA='NeiParaggiCalendar/0.4'
+import time, xml.etree.ElementTree as ET
+from collections import deque
+last_request={}
 class Parser(HTMLParser):
- def __init__(self): super().__init__(); self.active=False; self.buf=''; self.data=[]; self.links=[]
+ def __init__(self): super().__init__(); self.active=False; self.buf=''; self.data=[]; self.links=[]; self.feeds=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag=='script' and a.get('type')=='application/ld+json': self.active=True; self.buf=''
   if tag=='a' and a.get('href'): self.links.append(a['href'])
+  if tag=='link' and a.get('href') and a.get('type') in ('application/rss+xml','application/atom+xml'): self.feeds.append(a['href'])
  def handle_data(self,d):
   if self.active:self.buf+=d
  def handle_endtag(self,t):
@@ -27,13 +31,38 @@ class Parser(HTMLParser):
     if any(str(t).split('/')[-1].endswith('Event') for t in typ):yield x
     for y in x.values():yield from walk(y)
   yield from walk(self.data)
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+ def redirect_request(self, req, fp, code, msg, headers, newurl):return None
+opener=urllib.request.build_opener(NoRedirect())
 robots={}
 def fetch(url):
  p=urllib.parse.urlsplit(url);base=p.scheme+'://'+p.netloc
  if base not in robots:
-  r=urllib.robotparser.RobotFileParser(base+'/robots.txt');r.read();robots[base]=r
+  r=urllib.robotparser.RobotFileParser(base+'/robots.txt')
+  try:
+   with opener.open(urllib.request.Request(r.url,headers={'User-Agent':UA}),timeout=10) as response:r.parse(response.read(500000).decode('utf-8','replace').splitlines())
+  except urllib.error.HTTPError as ex:
+   if ex.code==404:r.parse([])
+   else:raise
+  robots[base]=r
  if not robots[base].can_fetch(UA,url):raise ValueError('robots.txt non consente accesso')
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=12) as r:return Parser().parse(r.read(3000000).decode('utf-8','replace'))
+ delay=max(1.0,robots[base].crawl_delay(UA) or 0)
+ if delay>15:raise ValueError('Crawl-delay troppo elevato per questo aggiornamento')
+ time.sleep(max(0,delay-(time.monotonic()-last_request.get(base,0))))
+ last_request[base]=time.monotonic()
+ with opener.open(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=12) as r:
+  if r.geturl()!=url and not robots[base].can_fetch(UA,r.geturl()):raise ValueError('Redirect non consentito')
+  body=r.read(3000000).decode('utf-8','replace')
+ page=Parser().parse(body)
+ if body.lstrip().startswith('<?xml') or body.lstrip().startswith(('<rss','<feed')):
+  try:
+   root=ET.fromstring(body)
+   for item in root.iter():
+    if item.tag.split('}')[-1] in ('item','entry'):
+     for child in item:
+      if child.tag.split('}')[-1]=='link':page.links.append(child.get('href') or child.text or '')
+  except ET.ParseError:pass
+ return page
 def norm(s):return re.sub(r'[^\w]+',' ',str(s).lower()).strip()
 REGIONS='Abruzzo,Basilicata,Calabria,Campania,Emilia-Romagna,Friuli-Venezia Giulia,Lazio,Liguria,Lombardia,Marche,Molise,Piemonte,Puglia,Sardegna,Sicilia,Toscana,Trentino-Alto Adige,Umbria,Valle d’Aosta,Veneto'.split(',')
 def convert(e,url,src):
@@ -55,21 +84,33 @@ def convert(e,url,src):
 def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
-  count=0;errors=[]
-  try:
-   page=fetch(src['url']); pages=[(src['url'],page)];base=urllib.parse.urlsplit(src['url']).netloc
-   links=list(dict.fromkeys(urllib.parse.urljoin(src['url'],x).split('#')[0] for x in page.links));links=[x for x in links if urllib.parse.urlsplit(x).netloc==base and re.search(r'/[^/]*(sagra|festa|evento|mercatin|fiera)[^/]+',urllib.parse.urlsplit(x).path,re.I) and x!=src['url']][:12]
-   for link in links:
-    try:pages.append((link,fetch(link)))
-    except Exception as ex:errors.append(str(ex)[:120])
-   for url,p in pages:
-    for raw in p.events():
-     e=convert(raw,url,src)
-     if e:
-      if e.get('cancelled'):cancelled.add(e['id'])
-      else:events[e['id']]=e;count+=1
-  except Exception as ex:errors.append(str(ex)[:160])
-  report.append(dict(name=src['name'],found=count,errors=errors[:5]))
+  found=set();errors=[];visited=set();raw_count=0;rejected=0;queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
+  while queue and len(visited)<24:
+   url,depth=queue.popleft()
+   if url in visited:continue
+   visited.add(url)
+   try:page=fetch(url)
+   except Exception as ex:
+    errors.append(str(ex)[:160])
+    if depth==0 or getattr(ex,'code',None) in (403,429,503):break
+    continue
+   for raw in page.events():
+    raw_count+=1
+    try:e=convert(raw,url,src)
+    except (TypeError,ValueError,AttributeError):e=None
+    if not e:rejected+=1;continue
+    if e.get('cancelled'):cancelled.add(e['id'])
+    else:events[e['id']]=e;found.add(e['id'])
+   if depth>=2:continue
+   candidates=[]
+   for href in page.feeds+page.links:
+    link=urllib.parse.urljoin(url,href).split('#')[0];parts=urllib.parse.urlsplit(link)
+    if parts.scheme!='https' or parts.netloc!=base or link in visited:continue
+    if re.search(r'\.(jpg|png|pdf|zip|webp|svg)$',parts.path,re.I):continue
+    if href in page.feeds or re.search(r'sagr|fest|event|mercatin|fier|manifestaz|appuntament|calendari|weekend|feed|rss',parts.path,re.I):candidates.append(link)
+   for link in dict.fromkeys(candidates):
+    if len(queue)<60:queue.append((link,depth+1))
+  report.append(dict(name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,errors=list(dict.fromkeys(errors))[:8]))
  for k in cancelled:events.pop(k,None)
  (ROOT/'eventi.json').write_text(json.dumps(sorted(events.values(),key=lambda e:e['start']),ensure_ascii=False,indent=2)+'\n')
  (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),sources=report),ensure_ascii=False,indent=2)+'\n')
