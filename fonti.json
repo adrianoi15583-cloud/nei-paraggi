@@ -48,5 +48,125 @@
   {
     "name": "Sagritaly",
     "url": "https://sagritaly.com/"
+  },
+  {
+    "name": "Turismo Abruzzo",
+    "url": "https://abruzzoturismo.it/",
+    "region": "Abruzzo",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Basilicata",
+    "url": "https://www.basilicataturistica.it/",
+    "region": "Basilicata",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Calabria",
+    "url": "https://calabriastraordinaria.it/",
+    "region": "Calabria",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Campania",
+    "url": "https://www.incampania.com/",
+    "region": "Campania",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Emilia-Romagna",
+    "url": "https://emiliaromagnaturismo.it/",
+    "region": "Emilia-Romagna",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Friuli-Venezia Giulia",
+    "url": "https://www.turismofvg.it/",
+    "region": "Friuli-Venezia Giulia",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Liguria",
+    "url": "https://lamialiguria.it/",
+    "region": "Liguria",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Lombardia",
+    "url": "https://www.in-lombardia.it/",
+    "region": "Lombardia",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Marche",
+    "url": "https://www.turismo.marche.it/",
+    "region": "Marche",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Molise",
+    "url": "https://www.visitmolise.eu/",
+    "region": "Molise",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Piemonte",
+    "url": "https://www.visitpiemonte.com/",
+    "region": "Piemonte",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Puglia",
+    "url": "https://www.viaggiareinpuglia.it/",
+    "region": "Puglia",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Sardegna",
+    "url": "https://www.sardegnaturismo.it/",
+    "region": "Sardegna",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Sicilia",
+    "url": "https://www.visitsicily.info/",
+    "region": "Sicilia",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Toscana",
+    "url": "https://www.visittuscany.com/",
+    "region": "Toscana",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Trentino-Alto Adige",
+    "url": "https://www.visittrentino.info/",
+    "region": "Trentino-Alto Adige",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Trentino-Alto Adige",
+    "url": "https://www.suedtirol.info/",
+    "region": "Trentino-Alto Adige",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Umbria",
+    "url": "https://www.umbriatourism.it/",
+    "region": "Umbria",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Valle d’Aosta",
+    "url": "https://www.lovevda.it/",
+    "region": "Valle d’Aosta",
+    "candidate": true
+  },
+  {
+    "name": "Turismo Veneto",
+    "url": "https://www.veneto.eu/",
+    "region": "Veneto",
+    "candidate": true
   }
 ]
