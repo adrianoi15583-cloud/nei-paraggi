@@ -1,0 +1,72 @@
+[
+  {
+    "id": "castagna",
+    "name": "Sagra della castagna",
+    "town": "Montella",
+    "region": "Campania",
+    "category": "Sagre",
+    "icon": "🌰",
+    "lat": 40.84,
+    "lon": 15.02,
+    "start": "2026-11-28",
+    "end": "2026-11-29",
+    "cost": "Da verificare",
+    "description": "Esempio di scheda per provare le funzioni dell’app. Non rappresenta un appuntamento confermato."
+  },
+  {
+    "id": "olio",
+    "name": "Festa dell’olio nuovo",
+    "town": "Spello",
+    "region": "Umbria",
+    "category": "Feste",
+    "icon": "🫒",
+    "lat": 42.99,
+    "lon": 12.67,
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "cost": "Da verificare",
+    "description": "Esempio di scheda per provare le funzioni dell’app. Non rappresenta un appuntamento confermato."
+  },
+  {
+    "id": "natale",
+    "name": "Mercatino di Natale",
+    "town": "Trento",
+    "region": "Trentino-Alto Adige",
+    "category": "Mercatini",
+    "icon": "🎄",
+    "lat": 46.07,
+    "lon": 11.12,
+    "start": "2026-12-05",
+    "end": "2026-12-08",
+    "cost": "Gratuito",
+    "description": "Esempio di scheda per provare le funzioni dell’app. Non rappresenta un appuntamento confermato."
+  },
+  {
+    "id": "tartufo",
+    "name": "Festa del tartufo",
+    "town": "San Miniato",
+    "region": "Toscana",
+    "category": "Sagre",
+    "icon": "🍄",
+    "lat": 43.68,
+    "lon": 10.85,
+    "start": "2026-11-28",
+    "end": "2026-11-29",
+    "cost": "Da verificare",
+    "description": "Esempio di scheda per provare le funzioni dell’app. Non rappresenta un appuntamento confermato."
+  },
+  {
+    "id": "borgo",
+    "name": "Tradizioni del borgo",
+    "town": "Gradara",
+    "region": "Marche",
+    "category": "Cultura",
+    "icon": "🏰",
+    "lat": 43.94,
+    "lon": 12.77,
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "cost": "Da verificare",
+    "description": "Esempio di scheda per provare le funzioni dell’app. Non rappresenta un appuntamento confermato."
+  }
+]

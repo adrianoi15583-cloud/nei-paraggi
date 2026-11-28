@@ -1,0 +1,2 @@
+NEI PARAGGI 0.1 — PROTOTIPO
+Aprire index.html per una prova locale. Per mappa serve Internet. Per GPS e installazione PWA usare hosting HTTPS (es. Netlify). Caricare tutti i file della cartella insieme. I dati sono esclusivamente dimostrativi, anche i costi. Nessuna fonte ufficiale, automazione, APK, PayPal o segnalazione è configurata. La mappa usa Leaflet e OpenStreetMap. Il logo è provvisorio. Preferiti locali al browser. Non pubblicare come calendario reale. Il file eventi.json è la base per il futuro aggiornamento centralizzato.
