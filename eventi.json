@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "8e71636ce6efad639a26",
+    "name": "Il Mercatino di Trevignano Romano",
+    "town": "Trevignano Romano",
+    "region": "Lazio",
+    "start": "2026-10-04",
+    "end": "2026-11-29",
+    "lat": 42.1555619,
+    "lon": 12.2451715,
+    "category": "Mercatini",
+    "icon": "🛍️",
+    "cost": "Da verificare",
+    "description": "Mercatini: appuntamento a Trevignano Romano. Consulta la fonte per programma, orari e conferma.",
+    "source": "https://www.dizona.it/roma/trevignano-romano/eventi/il-mercatino-di-trevignano-romano",
+    "sourceName": "DiZona"
+  },
+  {
+    "id": "e72b926211e18a86e2db",
+    "name": "51ª Fiera del Disco Roma",
+    "town": "Roma",
+    "region": "Lazio",
+    "start": "2026-11-28",
+    "end": "2026-11-29",
+    "lat": 41.7857514,
+    "lon": 12.4344117,
+    "category": "Cultura",
+    "icon": "🏛️",
+    "cost": "Da verificare",
+    "description": "Cultura: appuntamento a Roma. Consulta la fonte per programma, orari e conferma.",
+    "source": "https://www.dizona.it/roma/eventi/fiera-del-disco-roma-2026",
+    "sourceName": "DiZona"
+  },
+  {
+    "id": "4e5aa7792646c4d8cd67",
+    "name": "13 anni insieme: festa al Centro Commerciale La Noce con Martufello e i Cugini di Campagna",
+    "town": "San Cesareo",
+    "region": "Lazio",
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "lat": 41.8262142,
+    "lon": 12.7892844,
+    "category": "Feste",
+    "icon": "🎉",
+    "cost": "Da verificare",
+    "description": "Feste: appuntamento a San Cesareo. Consulta la fonte per programma, orari e conferma.",
+    "source": "https://www.dizona.it/roma/san-cesareo/eventi/festa-13-anni-centro-commerciale-la-noce",
+    "sourceName": "DiZona"
+  },
+  {
+    "id": "860e3f1c40542f28901d",
+    "name": "Il Mercatino di Campagnano",
+    "town": "Campagnano di Roma",
+    "region": "Lazio",
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "lat": 42.1406499,
+    "lon": 12.3830346,
+    "category": "Mercatini",
+    "icon": "🛍️",
+    "cost": "Da verificare",
+    "description": "Mercatini: appuntamento a Campagnano di Roma. Consulta la fonte per programma, orari e conferma.",
+    "source": "https://www.dizona.it/roma/campagnano-di-roma/eventi/mercatino-di-campagnano-novembre-2026",
+    "sourceName": "DiZona"
+  }
+]
