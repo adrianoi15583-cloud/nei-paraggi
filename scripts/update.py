@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 TODAY=dt.datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
-UA='NeiParaggiCalendar/0.5'
+UA='NeiParaggiCalendar/1.0'
 import html
 import time, xml.etree.ElementTree as ET
 from collections import deque
@@ -92,7 +92,7 @@ def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
   found=set();errors=[];visited=set();raw_count=0;rejected=0;queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
-  while queue and len(visited)<24:
+  while queue and len(visited)<(10 if src.get("candidate") else 24):
    url,depth=queue.popleft()
    if url in visited:continue
    visited.add(url)
@@ -120,5 +120,5 @@ def main():
   report.append(dict(name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,errors=list(dict.fromkeys(errors))[:8]))
  for k in cancelled:events.pop(k,None)
  (ROOT/'eventi.json').write_text(json.dumps(sorted(events.values(),key=lambda e:e['start']),ensure_ascii=False,indent=2)+'\n')
- (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),sources=report),ensure_ascii=False,indent=2)+'\n')
+ (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),regions={r:sum(e.get("region")==r for e in events.values()) for r in REGIONS},sources=report),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
