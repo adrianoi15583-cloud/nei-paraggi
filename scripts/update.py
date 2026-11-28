@@ -3,7 +3,8 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 TODAY=dt.datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
-UA='NeiParaggiCalendar/0.4'
+UA='NeiParaggiCalendar/0.5'
+import html
 import time, xml.etree.ElementTree as ET
 from collections import deque
 last_request={}
@@ -80,7 +81,13 @@ def convert(e,url,src):
   if not (35<=lat<=48 and 6<=lon<=19):lat=lon=None
  except (ValueError,TypeError,KeyError):pass
  n=norm(name);cat='Sagre' if 'sagra' in n else 'Mercatini' if 'mercat' in n else 'Feste' if 'festa' in n else 'Cultura';link=urllib.parse.urljoin(url,str(e.get('url') or url));link=link if link.startswith('https://') else url
- return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],cost='Da verificare',description=f'{cat}: appuntamento a {town}. Consulta la fonte per programma, orari e conferma.',source=link,sourceName=src['name'])
+ description=html.unescape(re.sub(r'<[^>]+>', ' ', str(e.get('description') or '')));description=' '.join(description.split())[:600]
+ schedule=e.get('eventSchedule');schedule=schedule if isinstance(schedule,dict) else {}
+ days=schedule.get('byDay',[]);days=[days] if isinstance(days,str) else days
+ weekdays=[i for i,n in enumerate(['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']) if any(str(d).endswith(n) for d in days)]
+ offers=e.get('offers');offers=offers if isinstance(offers,dict) else {}
+ cost='Gratuito' if e.get('isAccessibleForFree') is True or str(offers.get('price')) in ('0','0.0','0.00') else 'Da verificare'
+ return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description or f'{cat}: appuntamento a {town}. Consulta la fonte per programma, orari e conferma.',source=link,sourceName=src['name'])
 def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
