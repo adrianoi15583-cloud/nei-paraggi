@@ -5,11 +5,15 @@ on:
     - cron: '0 4 * * *'
 permissions:
   contents: write
-concurrency: calendario
+  pages: write
+  id-token: write
+concurrency:
+  group: calendario
+  cancel-in-progress: false
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,3 +25,20 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add eventi.json aggiornamento.json
           git diff --cached --quiet || (git commit -m 'Aggiorna calendario' && git push)
+      - uses: actions/configure-pages@v5
+      - run: |
+          mkdir -p _site
+          cp index.html sw.js manifest.json icon.svg demo.js eventi.json aggiornamento.json fonti.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  pubblica:
+    needs: aggiorna
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Pubblica
+        id: deployment
+        uses: actions/deploy-pages@v4
