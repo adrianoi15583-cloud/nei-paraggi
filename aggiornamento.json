@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28T14:24:50.577539+00:00",
-  "total": 51,
+  "date": "2026-11-28T14:38:00.095876+00:00",
+  "total": 74,
   "sources": [
     {
       "name": "Visit Lazio",
@@ -12,11 +12,13 @@
     },
     {
       "name": "DiZona",
-      "found": 0,
-      "pages": 1,
-      "structured": 0,
+      "found": 24,
+      "pages": 24,
+      "structured": 26,
       "rejected": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 302: Found"
+      ]
     },
     {
       "name": "Lazio Nascosto",
@@ -43,7 +45,7 @@
       "structured": 0,
       "rejected": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -94,9 +96,11 @@
       "name": "Sagritaly",
       "found": 0,
       "pages": 24,
-      "structured": 9,
-      "rejected": 9,
-      "errors": []
+      "structured": 2,
+      "rejected": 2,
+      "errors": [
+        "<urlopen error timed out>"
+      ]
     }
   ]
 }
