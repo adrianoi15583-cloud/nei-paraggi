@@ -1,6 +1,28 @@
 {
-  "date": "2026-11-28T14:38:00.095876+00:00",
+  "date": "2026-11-28T15:08:15.610765+00:00",
   "total": 74,
+  "regions": {
+    "Abruzzo": 2,
+    "Basilicata": 0,
+    "Calabria": 0,
+    "Campania": 1,
+    "Emilia-Romagna": 3,
+    "Friuli-Venezia Giulia": 0,
+    "Lazio": 46,
+    "Liguria": 0,
+    "Lombardia": 1,
+    "Marche": 2,
+    "Molise": 1,
+    "Piemonte": 4,
+    "Puglia": 3,
+    "Sardegna": 0,
+    "Sicilia": 1,
+    "Toscana": 4,
+    "Trentino-Alto Adige": 0,
+    "Umbria": 0,
+    "Valle d’Aosta": 0,
+    "Veneto": 6
+  },
   "sources": [
     {
       "name": "Visit Lazio",
@@ -45,7 +67,7 @@
       "structured": 0,
       "rejected": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -77,7 +99,7 @@
     {
       "name": "Sagriamo",
       "found": 0,
-      "pages": 1,
+      "pages": 6,
       "structured": 0,
       "rejected": 0,
       "errors": []
@@ -96,11 +118,193 @@
       "name": "Sagritaly",
       "found": 0,
       "pages": 24,
-      "structured": 2,
-      "rejected": 2,
+      "structured": 3,
+      "rejected": 3,
       "errors": [
         "<urlopen error timed out>"
       ]
+    },
+    {
+      "name": "Turismo Abruzzo",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
+    },
+    {
+      "name": "Turismo Basilicata",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
+    },
+    {
+      "name": "Turismo Calabria",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Campania",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "<urlopen error timed out>"
+      ]
+    },
+    {
+      "name": "Turismo Emilia-Romagna",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 302: Found"
+      ]
+    },
+    {
+      "name": "Turismo Friuli-Venezia Giulia",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
+    },
+    {
+      "name": "Turismo Liguria",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Lombardia",
+      "found": 0,
+      "pages": 10,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Marche",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
+    },
+    {
+      "name": "Turismo Molise",
+      "found": 0,
+      "pages": 2,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Piemonte",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Puglia",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Sardegna",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
+    },
+    {
+      "name": "Turismo Sicilia",
+      "found": 0,
+      "pages": 10,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Toscana",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 302: 302"
+      ]
+    },
+    {
+      "name": "Turismo Trentino-Alto Adige",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 302: Moved Temporarily"
+      ]
+    },
+    {
+      "name": "Turismo Trentino-Alto Adige",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
+    },
+    {
+      "name": "Turismo Umbria",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
+    },
+    {
+      "name": "Turismo Valle d’Aosta",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "name": "Turismo Veneto",
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "errors": []
     }
   ]
 }
