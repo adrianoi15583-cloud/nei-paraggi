@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T05:08:12.504981+00:00",
+  "date": "2026-11-29T06:46:36.031094+00:00",
   "total": 73,
   "regions": {
     "Abruzzo": 2,
@@ -99,7 +99,7 @@
     {
       "name": "Sagriamo",
       "found": 0,
-      "pages": 1,
+      "pages": 6,
       "structured": 0,
       "rejected": 0,
       "errors": []
@@ -118,8 +118,8 @@
       "name": "Sagritaly",
       "found": 0,
       "pages": 24,
-      "structured": 4,
-      "rejected": 4,
+      "structured": 3,
+      "rejected": 3,
       "errors": [
         "<urlopen error timed out>"
       ]
@@ -293,7 +293,7 @@
     {
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "errors": []
