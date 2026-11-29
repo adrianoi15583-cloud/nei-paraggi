@@ -67,7 +67,8 @@
     "cost": "Gratuito",
     "description": "Lorenzaga dedica la sua festa al frico, tortino caldo e filante a base di formaggio, patate e cipolle, piatto simbolo della cucina friulana. Gli stand lo propongono in varianti classiche e creative, accompagnato da polente, salumi e vini locali. L’atmosfera è resa vivace da spettacoli musicali, mercatini artigianali e momenti di folklore che animano il borgo nei fine settimana autunnali. I visitatori possono scoprire le tradizioni gastronomiche del territorio e vivere un’esperienza di gusto autentica. È una sagra che trasforma un piatto semplice in protagonista assoluto, unendo sapore e conviv",
     "source": "https://sagreautentiche.it/sagre/sagra-del-frico-lorenzaga/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Pro Lorenzaga"
   },
   {
     "id": "0cb3e55699e1d6fd51e2",
@@ -85,7 +86,9 @@
     "cost": "Da verificare",
     "description": "A Terracina tornano “Le Domeniche del Gusto Lento”: dall’8 novembre al 6 dicembre cinque passeggiate culturali lungo la Via Appia patrimonio UNESCO Nell'ambito della 3ª edizione del festival “Gastronomica”, Archeoclub d'Italia propone un ciclo di itinerari guidati tra centro storico alto e basso, memorie storiche, archeologia e tradizioni enogastronomiche, con degustazione finale di prodotti tipici del territorio. I basoli millenari della Regina Viarum recentemente riconosciuta Patrimonio dell'Umanità UNESCO, i racconti dei viaggiatori del Grand Tour e la riscoperta delle antiche radici agroal",
     "source": "https://lazioeventi.com/eventi/le-domeniche-del-gusto-lento",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "bc5f3ebe7980abeb2d23",
@@ -121,7 +124,9 @@
     "cost": "Da verificare",
     "description": "A Terracina la grande musica risuona nella storia: dal 15 novembre all'8 dicembre la 2ª edizione del “Terracina Music Festival” Cinque matinée concertistiche al Teatro Romano promosse dall’Associazione Musicale Sergej Rachmaninov, dall’Assessorato alla Cultura della Città di Terracina e dalla Fondazione Città di Terracina: lirica, chitarra classica, danze popolari e suggestioni tra voce e fisarmonica a ingresso gratuito fino ad esaurimento posti. Il fascino millenario dell'archeologia romana che incontra la raffinatezza della musica dal vivo in un ciclo di appuntamenti domenicali e festivi: da",
     "source": "https://lazioeventi.com/eventi/terracina-music-festival",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "1bd4f4d345bb6c5bdf0e",
@@ -139,7 +144,9 @@
     "cost": "Da verificare",
     "description": "Dal 19 novembre 2026 al 10 gennaio 2027 l'Orto Botanico di Roma, ai piedi del Gianicolo in Trastevere, ospita il Christmas Garden Roma, prima edizione italiana del percorso di luci nato a Berlino nel 2017 e poi arrivato a Dresda, Amburgo, Barcellona e Parigi.",
     "source": "https://www.dizona.it/roma/eventi/christmas-garden-roma-2026",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Largo Cristina di Svezia 23A",
+    "province": "Roma"
   },
   {
     "id": "300d2e71a3ee4cfc0916",
@@ -157,7 +164,8 @@
     "cost": "Gratuito",
     "description": "Mezzane di Sotto festeggia due protagonisti assoluti dell’autunno: l’olio nuovo e il vino. Le cantine e i frantoi locali aprono le porte per proporre degustazioni, mentre gli stand gastronomici offrono piatti tipici veneti accompagnati da bruschette e calici generosi. La manifestazione è arricchita da mercatini artigianali, spettacoli folkloristici e momenti musicali che animano il borgo. Non mancano laboratori e mostre che raccontano la storia e le tradizioni agricole della zona. È una festa che intreccia cultura contadina, convivialità e gusto, trasformando il paese in un luogo di incontro e",
     "source": "https://sagreautentiche.it/sagre/festa-dellolio-e-del-vino-mezzane-di-sotto/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Prolocovalmezzane"
   },
   {
     "id": "77ba886e1b9fcb30196d",
@@ -193,7 +201,9 @@
     "cost": "Da verificare",
     "description": "Dal 20 novembre 2026 al 30 aprile 2027 il Forte Trionfale, una delle fortificazioni ottocentesche di Roma, ospita Amazing Wonders Immersive Experience: oltre 30 installazioni di arte digitale su 21.",
     "source": "https://www.dizona.it/roma/eventi/amazing-wonders-immersive-experience",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Trionfale 7400",
+    "province": "Roma"
   },
   {
     "id": "31f6a3f46af083500631",
@@ -211,7 +221,8 @@
     "cost": "Gratuito",
     "description": "A Impruneta, la Festa della Fettunta rende omaggio a uno dei piatti più semplici e autentici della tradizione toscana. La fettunta, fetta di pane toscano abbrustolito condita con olio extravergine d’oliva, rappresenta un simbolo della cucina contadina e della cultura dell’olio nuovo. Durante la manifestazione i visitatori possono degustare questa specialità accompagnata da prodotti tipici locali, vivendo un’esperienza che celebra i sapori genuini della tradizione toscana.",
     "source": "https://sagreautentiche.it/sagre/festa-della-fettunta-impruneta/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Società Mutuo Soccorso Mezzomonte"
   },
   {
     "id": "331446c670c94cf39e3a",
@@ -229,7 +240,9 @@
     "cost": "Gratuito",
     "description": "🎄✨ TORNANO LE CANTINE DI NATALE A COLONNA! ✨🎄 Il Natale si accende nel cuore del nostro centro storico! ❤️ Dal 21 novembre al 20 dicembre, più l’8 dicembre, vi aspettiamo per la 3ª edizione di Cantine di Natale, un appuntamento da vivere insieme tra luci…",
     "source": "https://www.dizona.it/roma/colonna/eventi/cantine-di-natale",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza Vittorio Emanuele II",
+    "province": "Roma"
   },
   {
     "id": "9ad66cf22e8d5f04e4f0",
@@ -265,7 +278,8 @@
     "cost": "Gratuito",
     "description": "Sogliano al Rubicone è pronta ad accogliere viaggiatori, turisti enogastronomici e appassionati della buona tavola per il rinomato evento che celebra l’affascinante storia del Formaggio di Fossa, eccellenza gastronomica che ha ottenuto il marchio DOP nel 2009. Il suo gusto deciso, ricco di sentori erbacei, ben si accompagna con quello dolce del miele, del savor, dei fichi caramellati o delle marmellate. Si utilizza nella preparazione di primi piatti, ad esempio cappelletti, passatelli e gnocchi; grattugiato o a scaglie diventa un ottimo condimento per pietanze, quali il carpaccio e la costata ",
     "source": "https://sagreautentiche.it/sagre/sagra-del-formaggio-di-fossa/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Pro Loco Sogliano Al Rubicone"
   },
   {
     "id": "0dc8e33b162d7801853f",
@@ -283,7 +297,8 @@
     "cost": "Gratuito",
     "description": "A Martellago il radicchio diventa protagonista di una mostra che valorizza uno dei prodotti più rappresentativi della cucina veneta. Gli stand propongono degustazioni di insalate, risotti, paste e piatti creativi che esaltano il sapore amarognolo di questo ortaggio. La manifestazione si arricchisce con mercatini, incontri con produttori e laboratori che raccontano la storia e le tecniche di coltivazione. Musica, spettacoli e momenti culturali animano il borgo, trasformandolo in un palcoscenico di sapori e tradizioni. È un evento che celebra la stagionalità e il legame con la terra, offrendo un",
     "source": "https://sagreautentiche.it/sagre/mostra-del-radicchio-martellago/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Mauro"
   },
   {
     "id": "d6d3f9c615377a8891b3",
@@ -301,7 +316,8 @@
     "cost": "Gratuito",
     "description": "La Festa della Cicerchia di Serra de’ Conti è un evento annuale che celebra uno dei legumi più antichi e preziosi della tradizione agricola marchigiana: la cicerchia. Questo legume, noto per la sua resistenza e il suo alto valore nutrizionale, è stato per secoli un alimento fondamentale nelle diete contadine. La cicerchia di Serra de’ Conti si distingue per la sua buccia sottile e il sapore delicato, che la rendono ideale per numerose preparazioni culinarie. La festa si svolge ogni anno nell’ultimo fine settimana di novembre, all’interno delle suggestive mura medievali di Serra de’ Conti. Le v",
     "source": "https://sagreautentiche.it/sagre/festa-della-cicerchia-serra-de-conti/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Associazione Festa Della Cicerchia"
   },
   {
     "id": "03356271527ad24857ed",
@@ -355,7 +371,9 @@
     "cost": "Da verificare",
     "description": "A Christmas Carol il Musical arriva al Teatro Brancaccio dal 27 al 29 novembre 2026, con Roberto Ciufoli nei panni di Ebenezer Scrooge. Lo spettacolo porta in scena il racconto di Charles Dickens con le musiche di Alan Menken, le liriche di Lynn Ahrens e la…",
     "source": "https://www.dizona.it/roma/eventi/a-christmas-carol-il-musical",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Merulana 244",
+    "province": "Roma"
   },
   {
     "id": "c6789fa5f1149065a407",
@@ -373,7 +391,10 @@
     "cost": "Da verificare",
     "description": "Dal 27 al 29 novembre il Teatro India ospita Pinocchia, adolescente di legno, una rilettura al femminile del burattino di Carlo Collodi, nell'anno del bicentenario della sua nascita.",
     "source": "https://www.dizona.it/roma/eventi/pinocchia-adolescente-di-legno",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Lungotevere Vittorio Gassman, 1",
+    "province": "Roma",
+    "organizer": "Teatro di Roma - Teatro Nazionale"
   },
   {
     "id": "e72b926211e18a86e2db",
@@ -409,7 +430,8 @@
     "cost": "Gratuito",
     "description": "Polverara celebra la sua gallina tipica con una fiera che unisce zootecnia e gastronomia. L’evento propone esposizioni dedicate a questa razza antica e menù a tema che valorizzano sia la carne sia le uova, cucinate in ricette tradizionali venete. Gli stand gastronomici, le osterie e i ristoranti del territorio offrono preparazioni che esaltano la delicatezza di questa carne pregiata. Le vie del paese si animano con mercatini, spettacoli folkloristici e musica che rendono l’atmosfera festosa e conviviale. È una fiera che racconta il legame profondo tra territorio e allevamento, trasformando una",
     "source": "https://sagreautentiche.it/sagre/fiera-della-gallina-di-polverara/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "organizer": "Pro Loco Polverara 2016 Aps"
   },
   {
     "id": "5ea69826d453b7f24746",
@@ -463,7 +485,8 @@
     "cost": "Gratuito",
     "description": "Nel paese di Codiverno di Vigonza la Festa dea Renga celebra una tradizione gastronomica veneta legata al consumo dell’aringa, alimento storicamente diffuso nella cucina popolare. Durante la manifestazione l’aringa viene proposta in diverse preparazioni tipiche, spesso accompagnata da polenta e altri prodotti del territorio. Gli stand gastronomici e i momenti di festa animano il borgo creando un’atmosfera conviviale che richiama le antiche tradizioni della cucina veneta.",
     "source": "https://sagreautentiche.it/sagre/festa-dea-renga-codiverno-di-vigonza/",
-    "sourceName": "Sagre Autentiche"
+    "sourceName": "Sagre Autentiche",
+    "address": "Via Bosco 36A"
   },
   {
     "id": "cda6ac03f2785e25e9d7",
@@ -499,7 +522,10 @@
     "cost": "Gratuito",
     "description": "Sapori d'Autunno porta al Mercato Coperto di Colleferro un fine settimana dedicato ai prodotti della stagione. Il Comune lo organizza negli spazi di Via Leonardo da Vinci, con i banchi del mercato aperti per un viaggio tra i gusti di fine novembre.",
     "source": "https://www.dizona.it/roma/colleferro/eventi/sapori-d-autunno-colleferro",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Leonardo da Vinci, 8",
+    "province": "Roma",
+    "organizer": "Comune di Colleferro"
   },
   {
     "id": "9b804dacab58248e5962",
@@ -517,7 +543,10 @@
     "cost": "Gratuito",
     "description": "La seconda edizione di Ensemble! – Suoni e Sapori dal Mondo: sabato 28 e domenica 29 novembre al Fusolab, due giorni per ascoltare, assaggiare e ballare con le comunità che vivono Roma, tra musica, cibo e racconti di viaggio.",
     "source": "https://www.dizona.it/roma/eventi/ensemble-suoni-e-sapori-dal-mondo",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Viale della Bella Villa 96",
+    "province": "Roma",
+    "organizer": "Fusolab 2.0"
   },
   {
     "id": "118a275f07c7e0eca4f8",
@@ -535,7 +564,9 @@
     "cost": "Gratuito",
     "description": "Aspettando il Natale a Km0 porta ad Allumiere, il 28 e 29 novembre 2026, due giorni dedicati ai prodotti del territorio e del Lazio: degustazioni, laboratori, stand dei produttori e dolci della tradizione natalizia.",
     "source": "https://www.dizona.it/roma/allumiere/eventi/aspettando-il-natale-a-km0-allumiere",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza della Repubblica 39",
+    "province": "Roma"
   },
   {
     "id": "adce54a1815c4cc01081",
@@ -553,7 +584,10 @@
     "cost": "Gratuito",
     "description": "Sabato 28 e domenica 29 novembre il Park Hotel Villa Grazioli di Grottaferrata apre saloni e giardino all'ottava edizione del suo Christmas Market, dalle 10:00 alle 20:00 con ingresso gratuito. Il Comune di Grottaferrata patrocina l'evento.",
     "source": "https://www.dizona.it/roma/grottaferrata/eventi/christmas-market-a-villa-grazioli-2026",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Umberto Pavoni 19",
+    "province": "Roma",
+    "organizer": "Park Hotel Villa Grazioli"
   },
   {
     "id": "3e9358391247f2529607",
@@ -607,7 +641,9 @@
     "cost": "Da verificare",
     "description": "Ad Anagni la storia millenaria dei pontefici incontra le eccellenze vitivinicole del territorio: sabato 28 e domenica 29 novembre arriva il tour enogastronomico “Quattro Papi per Quattro Cantine” Promosso dalla Pro Loco Anagni APS con il contributo della Regione Lazio, un doppio appuntamento gratuito tra visite guidate nel cuore della Città dei Papi, approfondimenti culturali e degustazioni. Domenica 29 novembre prevista anche la visita accessibile in LIS (Lingua dei Segni Italiana). Il fascino della storia medievale della Città dei Papi, il racconto dei grandi pontefici legati al territorio e",
     "source": "https://lazioeventi.com/eventi/quattro-papi-per-quattro-cantine-tour-enogastronomico",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Frosinone"
   },
   {
     "id": "4e5aa7792646c4d8cd67",
@@ -625,7 +661,10 @@
     "cost": "Gratuito",
     "description": "Il Centro Commerciale La Noce festeggia un traguardo speciale e i veri protagonisti siete voi! Vi aspetta un pomeriggio indimenticabile ricco di risate, grande musica e divertimento con ospiti d'eccezione: il grandissimo comico Martufello e i mitici Cugini di…",
     "source": "https://www.dizona.it/roma/san-cesareo/eventi/festa-13-anni-centro-commerciale-la-noce",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "via Casilina 82/B",
+    "province": "Roma",
+    "organizer": "Centro Commerciale La Noce"
   },
   {
     "id": "860e3f1c40542f28901d",
@@ -643,7 +682,9 @@
     "cost": "Gratuito",
     "description": "Domenica 29 novembre 2026 torna Il Mercatino di Campagnano, l'appuntamento che riempie di banchi il centro storico di Campagnano di Roma ogni ultima domenica del mese. Gli espositori arrivano da tutto il Lazio.",
     "source": "https://www.dizona.it/roma/campagnano-di-roma/eventi/mercatino-di-campagnano-novembre-2026",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza Cesare Leonelli",
+    "province": "Roma"
   },
   {
     "id": "06a2e08093133a370720",
@@ -679,7 +720,9 @@
     "cost": "Da verificare",
     "description": "Il balletto che apre le feste arriva a Tivoli: domenica 29 novembre 2026 alle 17:00 il Cinema Teatro Giuseppetti ospita Lo Schiaccianoci della Compagnia Almatanz, balletto in due atti sulle musiche di Tchaikovsky, con regia e coreografie di Luigi Martelletta.",
     "source": "https://www.dizona.it/roma/tivoli/eventi/lo-schiaccianoci-compagnia-almatanz",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Vicolo dell'Inversata 5",
+    "province": "Roma"
   },
   {
     "id": "c37e3ee04ad9cd741c53",
@@ -697,7 +740,10 @@
     "cost": "Gratuito",
     "description": "Albano S'illumina porta il Natale a Villa Doria, ad Albano Laziale, dal 29 novembre 2026 al 10 gennaio 2027: 43 giorni di apertura, con l'ingresso principale da Piazza Mazzini.",
     "source": "https://www.dizona.it/roma/albano-laziale/eventi/albano-s-illumina-2026",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza Giuseppe Mazzini",
+    "province": "Roma",
+    "organizer": "T Eventi"
   },
   {
     "id": "d7f90ecb322ed2519f42",
@@ -715,7 +761,10 @@
     "cost": "Da verificare",
     "description": "Una biodiversità inaspettata a pochi \"metri\" da casa. Ci aspetta uno degli angoli più suggestivi del Parco Regionale dell’Appia Antica, incastonato nel cuore pulsante di Roma.",
     "source": "https://www.dizona.it/roma/eventi/trekking-urbano-a-roma-nel-parco-della-caffarella-la-valle-della-ninfa-egeria",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Largo Pietro Tacchi Venturi, 00197 Roma RM",
+    "province": "Roma",
+    "organizer": "GreenTrek.it"
   },
   {
     "id": "2434e1c13b602a9fd899",
@@ -733,7 +782,9 @@
     "cost": "Da verificare",
     "description": "Domenica 29 novembre il Salone delle Fontane all'Eur ospita l'ottava edizione di Panettone Maximo, il festival del panettone artigianale. Dalle 11:00 alle 20:00 giri tra i banchi di 40 pasticcerie e forni arrivati da tutta Italia e assaggi i loro panettoni…",
     "source": "https://www.dizona.it/roma/eventi/panettone-maximo-2026",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Ciro il Grande, 10",
+    "province": "Roma"
   },
   {
     "id": "310e4a9e2ca74aacf1b5",
@@ -751,7 +802,9 @@
     "cost": "Gratuito",
     "description": "Domenica 29 novembre alle 16:30 Florian Metateatro porta al Centrale Preneste Teatro «La Bella addormentata», spettacolo di attori e marionette per bambini dai 4 anni. Fa parte della sezione «Infanzie in gioco» della rassegna Centrale Preneste Art Factory.",
     "source": "https://www.dizona.it/roma/eventi/la-bella-addormentata-florian-metateatro",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Alberto da Giussano, 58",
+    "province": "Roma"
   },
   {
     "id": "96650a48f1c636a84861",
@@ -769,7 +822,10 @@
     "cost": "Da verificare",
     "description": "Street Workout Roma - Waiting for Christmas è un allenamento a ritmo di musica tra i monumenti della Roma imperiale, in programma domenica 29 novembre 2026 dalle 10:00 alle 12:00.",
     "source": "https://www.dizona.it/roma/eventi/street-workout-roma-waiting-for-christmas",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via del Circo Massimo",
+    "province": "Roma",
+    "organizer": "Street Workout Italia"
   },
   {
     "id": "7968b2605cfb4ea26abc",
@@ -787,7 +843,9 @@
     "cost": "Gratuito",
     "description": "La Bruschetta tra i Vicoli debutta a Pisoniano con la prima edizione, domenica 29 novembre. Cammini per il centro storico del borgo e ti fermi a diverse tappe di gusto: messe in fila, compongono un menù completo. Organizza U.G.A.S. 2.",
     "source": "https://www.dizona.it/roma/pisoniano/eventi/la-bruschetta-tra-i-vicoli-2026",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza Municipio",
+    "province": "Roma"
   },
   {
     "id": "2fc65ba08b4d23ce2217",
@@ -805,7 +863,10 @@
     "cost": "Da verificare",
     "description": "ANOHNI porta a Roma «Wilderness», l'unica data italiana del suo live: domenica 29 novembre 2026 alle 20:00 nella Sala Santa Cecilia dell'Auditorium Parco della Musica Ennio Morricone.",
     "source": "https://www.dizona.it/roma/eventi/anohni-wilderness",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Viale Pietro de Coubertin, 30",
+    "province": "Roma",
+    "organizer": "Fondazione Musica per Roma"
   },
   {
     "id": "eba8d515b71cb9546926",
@@ -823,7 +884,9 @@
     "cost": "Gratuito",
     "description": "Fuori Serra porta cibo, musica e bancarelle all'Agricola Ciciliano, sulla Via Empolitana ai piedi del paese. Si comincia domenica 29 novembre alle 11:00 e l'ingresso è libero.",
     "source": "https://www.dizona.it/roma/ciciliano/eventi/fuori-serra-food-music-market",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Empolitana km 11,400",
+    "province": "Roma"
   },
   {
     "id": "0a6950dab67edf54b613",
@@ -841,7 +904,10 @@
     "cost": "Da verificare",
     "description": "Domenica 29 novembre 2026 i Belle and Sebastian suonano all'Orion Live Club di Ciampino. La band scozzese festeggia i trent'anni di If You're Feeling Sinister e aggiunge una terza data italiana a quelle di luglio a Milano e Bologna.",
     "source": "https://www.dizona.it/roma/ciampino/eventi/belle-and-sebastian-orion-ciampino",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Viale John Fitzgerald Kennedy 52",
+    "province": "Roma",
+    "organizer": "Barley Arts"
   },
   {
     "id": "e0172c3afa7b8c774b0e",
@@ -859,7 +925,10 @@
     "cost": "Gratuito",
     "description": "Domenica 29 novembre 2026, dalle 10:00 alle 14:00, l'Istituto VILLÆ apre il Mausoleo dei Plautii insieme all'area verde che lo circonda, di solito chiusa ai visitatori.",
     "source": "https://www.dizona.it/roma/tivoli/eventi/apertura-straordinaria-mausoleo-dei-plautii",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Via Maremmana Inferiore",
+    "province": "Roma",
+    "organizer": "Istituto Villa Adriana e Villa d'Este – VILLÆ"
   },
   {
     "id": "2667adbce4c65d4cbbcf",
@@ -877,7 +946,9 @@
     "cost": "Da verificare",
     "description": "A Terracina tornano “Le Domeniche del Gusto Lento”: dall’8 novembre al 6 dicembre cinque passeggiate culturali lungo la Via Appia patrimonio UNESCO Nell'ambito della 3ª edizione del festival “Gastronomica”, Archeoclub d'Italia propone un ciclo di itinerari guidati tra centro storico alto e basso, memorie storiche, archeologia e tradizioni enogastronomiche, con degustazione finale di prodotti tipici…",
     "source": "https://lazioeventi.com/eventi/le-domeniche-del-gusto-lento",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "f612464fb4006efb6051",
@@ -895,7 +966,9 @@
     "cost": "Da verificare",
     "description": "A Pofi un viaggio nella preistoria tra natura, archeologia e sperimentazione sul campo: domenica 29 novembre torna l’“Archeotrekking a Cava Pompi” Promosso dall’Amministrazione Comunale di Pofi e dal Museo Preistorico “Pietro Fedele” con il patrocinio del Consiglio Regionale del Lazio e la collaborazione di TUA, una mattinata gratuita alla scoperta dello storico giacimento preistorico insieme al Prof. Italo Biddittu e al direttore Marco Germani. Un cammino accessibile nel cuore della Ciociaria per riscoprire le radici più antiche della presenza umana sul territorio, tra ricerca scientifica e d",
     "source": "https://lazioeventi.com/eventi/archeotrekking-a-cava-pompi",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Frosinone"
   },
   {
     "id": "57d7e7c15d48b8549761",
@@ -913,7 +986,9 @@
     "cost": "Da verificare",
     "description": "A Terracina la grande musica risuona nella storia: dal 15 novembre all'8 dicembre la 2ª edizione del “Terracina Music Festival” Cinque matinée concertistiche al Teatro Romano promosse dall’Associazione Musicale Sergej Rachmaninov, dall’Assessorato alla Cultura della Città di Terracina e dalla Fondazione Città di Terracina: lirica, chitarra classica, danze popolari e suggestioni tra voce e fisarmonica…",
     "source": "https://lazioeventi.com/eventi/terracina-music-festival",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "54fb942a156d69b6ca86",
@@ -931,7 +1006,9 @@
     "cost": "Da verificare",
     "description": "Dall’olivo alla tavola, passando per le rotte commerciali dell’Impero: domenica 29 novembre scopriamo L’Olio dei Romani direttamente dentro gli antichi Horrea di Caposele a Formia. ​In occasione di OliFest!, ripercorreremo tutte le fasi di questo prodotto straordinario — produzione, conservazione, commercio e usi nella vita quotidiana — proprio negli ambienti che duemila anni fa custodivano le merci in arrivo dal mare. 29 Novembre 2026 | Ore 10:00 – 13:00 Area Archeologica di Caposele (Vindicio, Formia) Partecipazione gratuita (prenotazione obbligatoria) Prenota su WhatsApp: 349 5328280 (speci",
     "source": "https://lazioeventi.com/eventi/lolio-dei-romani",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "59542c86205983336d60",
@@ -949,7 +1026,9 @@
     "cost": "Da verificare",
     "description": "Il gruppo Guides for Gaza, guide turistiche professioniste di Roma e Lazio, è pronto a ripartire! Vi unite a noi? Abbiamo preparato un preparato un fitto calendario di appuntamenti che si svolgeranno non solo a Roma e dintorni bensì anche in Ciociaria e in Tuscia, là dove l'arte, la natura e la cultura incontrano la solidarietà e il soccorso. Con rinnovata convinzione e determinazione ci mettiamo a disposizione di EMERGENCY andando, noi e voi tutti insieme, a supportare i loro progetti sanitari a Gaza, per tutto il mese di novembre. Vi proponiamo passeggiate, trekking, giri in bicicletta e vis",
     "source": "https://lazioeventi.com/eventi/nella-citta-dei-papi-visita-guidata-di-anagni-per-emergency",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Frosinone"
   },
   {
     "id": "0c29bed75b8fe4a5c40f",
@@ -967,7 +1046,9 @@
     "cost": "Da verificare",
     "description": "Una biodiversità inaspettata a pochi \"metri\" da casa. Ci aspetta uno degli angoli più suggestivi del Parco Regionale dell’Appia Antica, incastonato nel cuore pulsante di Roma. La Valle della Caffarella è un luogo dove leggenda, storia e biodiversità si intrecciano in modo indissolubile. Attraverseremo un territorio variegato fatto di prati aperti, piccoli boschi e aree di macchia mediterranea, per ammirare piante e fiori caratteristici. E' un regno plasmato dalle acque del mitico fiume Almone: un reticolato di fiumi, marane, fonti e piccoli laghetti nascosti tra fitti canneti. Lungo il percors",
     "source": "https://lazioeventi.com/eventi/la-valle-della-ninfa-egeria",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Via Leopardi",
+    "province": "Roma"
   },
   {
     "id": "b86aa022225c53b759b9",
@@ -985,7 +1066,9 @@
     "cost": "Da verificare",
     "description": "L’ultima domenica di ogni mese si possono visitare i Musei Vaticani gratis. In questa occasione non è possibile fare la prenotazione. Per accedere gratuitamente ai musei è necessario fare la coda all’ingresso. Sono tantissime le persone che si recano l’ultima domenica del mese a Roma per visitare i Musei Vaticani gratis. Tutti gli altri giorni dell’anno, eccetto le festività religiose, i Musei Vaticani e la Cappella Sistina sono prenotabili. La prenotazione ti permette di saltare la coda all’ingresso. Basterà soltanto presentarsi 15 minuti prima dell’orario prenotato con la stampa del voucher.",
     "source": "https://lazioeventi.com/eventi/musei-vaticani-ingresso-gratuito-2026-02-22-2026-03-29-2026-04-26-2026-05-31-2026-06-28-2026-07-26-2026-08-30-2026-09-27-2026-10-25-2026-11-29",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Via Leopardi",
+    "province": "Roma"
   },
   {
     "id": "604320a76b4acd94692b",
@@ -1003,7 +1086,9 @@
     "cost": "Da verificare",
     "description": "A Rocca Massima una domenica dedicata ai sapori autentici della tradizione contadina: il 29 novembre torna la 6ª edizione della “Sagra della Polenta” Promossa dall’Associazione La Castagna di Rocca Massima A.P.S. in collaborazione con il Comune di Rocca Massima, una giornata tra mercatino artigianale, menù tradizionale a pranzo a 18 euro e musica dal vivo con la Scoppoletta Band. Il calore della cucina tradizionale sui Monti Lepini, il profumo della polenta fumante condita secondo le ricette locali e l’allegria della musica dal vivo: domenica 29 novembre 2026 torna a Rocca Massima l’atteso app",
     "source": "https://lazioeventi.com/eventi/sagra-della-polenta-rocca-massima",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune di Rocca Massima",
+    "province": "Latina"
   },
   {
     "id": "286b30ba423719becc97",
@@ -1039,7 +1124,10 @@
     "cost": "Gratuito",
     "description": "✨ Pomeriggio all’insegna della grande musica e delle emozioni natalizie nel cuore del borgo di Colonna! 🎤 Nell’ambito della 3ª edizione di Cantine di Natale, il Coro Gospel SisterHeart diretto da Irina Arozarena — cantante internazionale, musicista…",
     "source": "https://www.dizona.it/roma/colonna/eventi/coro-gospel-sisterheart-con-irina-arozarena",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza Vittorio Emanuele II",
+    "province": "Roma",
+    "organizer": "TamTam Eventi"
   },
   {
     "id": "fc18aa91369feb8d394d",
@@ -1057,7 +1145,9 @@
     "cost": "Da verificare",
     "description": "A Terracina tornano “Le Domeniche del Gusto Lento”: dall’8 novembre al 6 dicembre cinque passeggiate culturali lungo la Via Appia patrimonio UNESCO Nell'ambito della 3ª edizione del festival “Gastronomica”, Archeoclub d'Italia propone un ciclo di itinerari guidati tra centro storico alto e basso, memorie storiche, archeologia e tradizioni enogastronomiche, con degustazione finale di prodotti tipici…",
     "source": "https://lazioeventi.com/eventi/le-domeniche-del-gusto-lento",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "337e629961e75b2dd45c",
@@ -1075,7 +1165,9 @@
     "cost": "Da verificare",
     "description": "A Terracina la grande musica risuona nella storia: dal 15 novembre all'8 dicembre la 2ª edizione del “Terracina Music Festival” Cinque matinée concertistiche al Teatro Romano promosse dall’Associazione Musicale Sergej Rachmaninov, dall’Assessorato alla Cultura della Città di Terracina e dalla Fondazione Città di Terracina: lirica, chitarra classica, danze popolari e suggestioni tra voce e fisarmonica…",
     "source": "https://lazioeventi.com/eventi/terracina-music-festival",
-    "sourceName": "Lazio Eventi"
+    "sourceName": "Lazio Eventi",
+    "address": "Comune",
+    "province": "Latina"
   },
   {
     "id": "f219646962d1223eba81",
@@ -1201,7 +1293,10 @@
     "cost": "Gratuito",
     "description": "Sabato 19 dicembre 2026 il centro storico di Colonna si anima con l'appuntamento delle Cantine di Natale, un pomeriggio tra musica dal vivo, atmosfera natalizia e degustazioni nel cuore del borgo.",
     "source": "https://www.dizona.it/roma/colonna/eventi/concerto-assy-e-paolo-valbonesi",
-    "sourceName": "DiZona"
+    "sourceName": "DiZona",
+    "address": "Piazza Vittorio Emanuele II",
+    "province": "Roma",
+    "organizer": "TamTam Eventi"
   },
   {
     "id": "b67007d421cae6308553",
