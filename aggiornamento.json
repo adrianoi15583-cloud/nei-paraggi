@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T07:29:36.958081+00:00",
+  "date": "2026-11-29T07:49:02.864472+00:00",
   "total": 73,
   "regions": {
     "Abruzzo": 2,
@@ -67,7 +67,7 @@
       "structured": 0,
       "rejected": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -99,7 +99,7 @@
     {
       "name": "Sagriamo",
       "found": 0,
-      "pages": 6,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "errors": []
