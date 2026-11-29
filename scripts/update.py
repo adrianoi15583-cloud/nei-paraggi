@@ -114,7 +114,7 @@ def enrich(event, page, url, src):
  for raw in page.events():
   if norm(raw.get('name')) != norm(event['name']):continue
   if str(raw.get('startDate',''))[:10] != event['start']:continue
-  candidate=convert(raw,actual,src)
+  candidate=convert(raw,getattr(page,"url",url),src)
   if not candidate or candidate.get('cancelled') or norm(candidate.get('town'))!=norm(event['town']):continue
   for k in ('address','organizer','phone','email','hours','posterUrl','posterAuthorized'):
    if candidate.get(k):event[k]=candidate[k]
