@@ -28,7 +28,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: |
           mkdir -p _site
-          cp index.html sw.js manifest.json icon.svg demo.js eventi.json aggiornamento.json fonti.json primavera.webp estate.webp autunno.webp inverno.webp _site/
+          cp index.html sw.js manifest.json icon.svg demo.js eventi.json aggiornamento.json fonti.json primavera.webp estate.webp autunno.webp inverno.webp categoria-*.webp _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
