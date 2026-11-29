@@ -66,6 +66,15 @@ def fetch(url):
  return page
 def norm(s):return re.sub(r'[^\w]+',' ',str(s).lower()).strip()
 REGIONS='Abruzzo,Basilicata,Calabria,Campania,Emilia-Romagna,Friuli-Venezia Giulia,Lazio,Liguria,Lombardia,Marche,Molise,Piemonte,Puglia,Sardegna,Sicilia,Toscana,Trentino-Alto Adige,Umbria,Valle d’Aosta,Veneto'.split(',')
+def approved_poster(e,url,src):
+ # Only explicitly approved, event-specific poster URLs; never assume image metadata grants rights.
+ entries=src.get('approvedPosters',{})
+ if not isinstance(entries,dict):return {}
+ event_url=urllib.parse.urljoin(url,str(e.get('url') or url))
+ approved=entries.get(event_url)
+ if isinstance(approved,str) and urllib.parse.urlsplit(approved).scheme=='https' and urllib.parse.urlsplit(approved).hostname:
+  return {'posterUrl':approved,'posterAuthorized':True}
+ return {}
 def convert(e,url,src):
  name=e.get('name');loc=e.get('location');loc=loc if isinstance(loc,dict) else {};a=loc.get('address');a=a if isinstance(a,dict) else {};town=a.get('addressLocality');region=a.get('addressRegion');region=next((r for r in REGIONS if norm(r)==norm(region)),None) or src.get('region');start=str(e.get('startDate',''))[:10];end=str(e.get('endDate') or start)[:10]
  if not all(isinstance(x,str) and x.strip() for x in [name,town,region]):return
@@ -87,7 +96,7 @@ def convert(e,url,src):
  weekdays=[i for i,n in enumerate(['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']) if any(str(d).endswith(n) for d in days)]
  offers=e.get('offers');offers=offers if isinstance(offers,dict) else {}
  cost='Gratuito' if e.get('isAccessibleForFree') is True or str(offers.get('price')) in ('0','0.0','0.00') else 'Da verificare'
- return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description or f'{cat}: appuntamento a {town}. Consulta la fonte per programma, orari e conferma.',source=link,sourceName=src['name'])
+ return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description or f'{cat}: appuntamento a {town}. Consulta la fonte per programma, orari e conferma.',source=link,sourceName=src['name'],**approved_poster(e,url,src))
 def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
@@ -107,7 +116,11 @@ def main():
     except (TypeError,ValueError,AttributeError):e=None
     if not e:rejected+=1;continue
     if e.get('cancelled'):cancelled.add(e['id'])
-    else:events[e['id']]=e;found.add(e['id'])
+    else:
+     previous=events.get(e['id'],{})
+     if previous.get('posterAuthorized') is True and previous.get('source')==e.get('source') and not e.get('posterUrl'):
+      e.update(posterAuthorized=True,posterUrl=previous.get('posterUrl'))
+     events[e['id']]=e;found.add(e['id'])
    if depth>=2:continue
    candidates=[]
    for href in page.feeds+page.links:
