@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29T15:19:19.227774+00:00",
-  "total": 163,
+  "date": "2026-11-29T15:56:53.993764+00:00",
+  "total": 164,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -19,7 +19,7 @@
     "Puglia": 2,
     "Sardegna": 0,
     "Sicilia": 0,
-    "Toscana": 3,
+    "Toscana": 4,
     "Trentino-Alto Adige": 0,
     "Umbria": 0,
     "Valle d’Aosta": 0,
@@ -42,14 +42,16 @@
       "errors": []
     },
     {
-      "detailPages": 24,
-      "enriched": 21,
+      "detailPages": 6,
+      "enriched": 28,
       "name": "DiZona",
-      "found": 0,
-      "pages": 1,
-      "structured": 0,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "found": 24,
+      "pages": 24,
+      "structured": 25,
+      "rejected": 1,
+      "rejectionReasons": {
+        "evento passato": 1
+      },
       "posters": 0,
       "errors": []
     },
@@ -158,16 +160,14 @@
       ]
     },
     {
-      "detailPages": 0,
-      "enriched": 6,
+      "detailPages": 2,
+      "enriched": 7,
       "name": "Sagritaly",
       "found": 6,
       "pages": 24,
-      "structured": 7,
-      "rejected": 1,
-      "rejectionReasons": {
-        "regione non riconosciuta": 1
-      },
+      "structured": 6,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
@@ -322,7 +322,7 @@
       "enriched": 0,
       "name": "Turismo Liguria",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
