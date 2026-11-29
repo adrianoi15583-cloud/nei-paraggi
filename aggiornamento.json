@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T15:56:53.993764+00:00",
+  "date": "2026-11-29T16:23:33.289481+00:00",
   "total": 164,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
@@ -90,7 +90,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -160,14 +160,16 @@
       ]
     },
     {
-      "detailPages": 2,
+      "detailPages": 1,
       "enriched": 7,
       "name": "Sagritaly",
       "found": 6,
       "pages": 24,
-      "structured": 6,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 7,
+      "rejected": 1,
+      "rejectionReasons": {
+        "regione non riconosciuta": 1
+      },
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
