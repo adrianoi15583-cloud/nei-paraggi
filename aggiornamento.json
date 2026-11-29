@@ -1,6 +1,7 @@
 {
-  "date": "2026-11-29T14:45:28.011520+00:00",
+  "date": "2026-11-29T15:02:28.990450+00:00",
   "total": 83,
+  "posters": 0,
   "regions": {
     "Abruzzo": 2,
     "Basilicata": 0,
@@ -32,19 +33,23 @@
       "pages": 24,
       "structured": 412,
       "rejected": 412,
+      "rejectionReasons": {
+        "comune mancante": 412
+      },
+      "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 2,
-      "enriched": 24,
+      "detailPages": 24,
+      "enriched": 21,
       "name": "DiZona",
-      "found": 24,
-      "pages": 24,
-      "structured": 25,
-      "rejected": 1,
-      "errors": [
-        "HTTP Error 302: Found"
-      ]
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
+      "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -54,18 +59,20 @@
       "pages": 24,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 301: Moved Permanently"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
-      "detailPages": 0,
-      "enriched": 10,
+      "detailPages": 9,
+      "enriched": 32,
       "name": "Lazio Eventi",
       "found": 10,
       "pages": 24,
       "structured": 19,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -76,6 +83,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "Crawl-delay troppo elevato per questo aggiornamento"
       ]
@@ -88,6 +97,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "HTTP Error 403: Forbidden"
       ]
@@ -100,16 +111,22 @@
       "pages": 24,
       "structured": 6,
       "rejected": 6,
+      "rejectionReasons": {
+        "evento passato": 6
+      },
+      "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 0,
-      "enriched": 22,
+      "detailPages": 1,
+      "enriched": 23,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
       "structured": 22,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -120,6 +137,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -130,6 +149,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
@@ -142,6 +163,10 @@
       "pages": 24,
       "structured": 9,
       "rejected": 9,
+      "rejectionReasons": {
+        "regione non riconosciuta": 9
+      },
+      "posters": 0,
       "errors": []
     },
     {
@@ -152,6 +177,8 @@
       "pages": 10,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -162,6 +189,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "HTTP Error 301: Moved Permanently"
       ]
@@ -174,6 +203,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -184,6 +215,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "HTTP Error 301: Moved Permanently"
       ]
@@ -196,6 +229,8 @@
       "pages": 9,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -206,6 +241,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
@@ -218,6 +255,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
@@ -230,6 +269,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -240,6 +281,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": [
         "<urlopen error timed out>"
       ]
@@ -249,24 +292,26 @@
       "enriched": 0,
       "name": "Turismo Emilia-Romagna",
       "found": 0,
-      "pages": 1,
-      "structured": 0,
-      "rejected": 0,
-      "errors": [
-        "HTTP Error 302: Found"
-      ]
+      "pages": 10,
+      "structured": 7,
+      "rejected": 7,
+      "rejectionReasons": {
+        "comune mancante": 7
+      },
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
       "enriched": 0,
       "name": "Turismo Friuli-Venezia Giulia",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 301: Moved Permanently"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -276,6 +321,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -286,6 +333,8 @@
       "pages": 10,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -293,12 +342,12 @@
       "enriched": 0,
       "name": "Turismo Marche",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 301: Moved Permanently"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -308,6 +357,8 @@
       "pages": 2,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -318,6 +369,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -328,6 +381,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -335,12 +390,12 @@
       "enriched": 0,
       "name": "Turismo Sardegna",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 301: Moved Permanently"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -350,6 +405,8 @@
       "pages": 10,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -357,36 +414,38 @@
       "enriched": 0,
       "name": "Turismo Toscana",
       "found": 0,
-      "pages": 1,
+      "pages": 5,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 302: 302"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
       "enriched": 0,
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
-      "pages": 1,
-      "structured": 0,
-      "rejected": 0,
-      "errors": [
-        "HTTP Error 302: Moved Temporarily"
-      ]
+      "pages": 10,
+      "structured": 3,
+      "rejected": 3,
+      "rejectionReasons": {
+        "comune mancante": 3
+      },
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
       "enriched": 0,
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 301: Moved Permanently"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -396,9 +455,9 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
-      "errors": [
-        "HTTP Error 301: Moved Permanently"
-      ]
+      "rejectionReasons": {},
+      "posters": 0,
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -408,6 +467,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     },
     {
@@ -418,6 +479,8 @@
       "pages": 1,
       "structured": 0,
       "rejected": 0,
+      "rejectionReasons": {},
+      "posters": 0,
       "errors": []
     }
   ]
