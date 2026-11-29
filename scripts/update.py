@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 TODAY=dt.datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
 UA='NeiParaggiCalendar/1.0'
-import html
+import html, csv, io, unicodedata
 import time, xml.etree.ElementTree as ET
 from collections import deque, Counter
 last_request={}
@@ -72,6 +72,39 @@ def fetch(url, hops=0):
  return page
 def norm(s):return re.sub(r'[^\w]+',' ',str(s).lower()).strip()
 REGIONS='Abruzzo,Basilicata,Calabria,Campania,Emilia-Romagna,Friuli-Venezia Giulia,Lazio,Liguria,Lombardia,Marche,Molise,Piemonte,Puglia,Sardegna,Sicilia,Toscana,Trentino-Alto Adige,Umbria,Valle d’Aosta,Veneto'.split(',')
+# Public geographical reference, derived from ISTAT by OpenDataSicilia.
+GEO_URL='https://raw.githubusercontent.com/opendatasicilia/comuni-italiani/main/dati/comuni.csv'
+GEO={}
+GEO_STATUS='not loaded'
+def geo_norm(v):
+ return norm(''.join(c for c in unicodedata.normalize('NFKD',str(v or '')) if not unicodedata.combining(c)))
+def load_geo():
+ global GEO_STATUS
+ try:
+  with urllib.request.urlopen(urllib.request.Request(GEO_URL,headers={'User-Agent':UA}),timeout=25) as r: data=r.read(8000000).decode('utf-8-sig')
+  reader=csv.DictReader(io.StringIO(data),delimiter=csv.Sniffer().sniff(data[:4096],delimiters=',;').delimiter)
+  index={}
+  for row in reader:
+   town=row['comune']; region=next((x for x in REGIONS if geo_norm(x)==geo_norm(row['den_reg'])),None)
+   if town and region:index.setdefault(geo_norm(town),[]).append((town,region,row['sigla'],row['den_prov']))
+  if len(index)<7000:raise ValueError('archivio incompleto')
+  GEO.update(index);GEO_STATUS=f'{len(index)} denominazioni'
+ except Exception as ex:GEO_STATUS=str(ex)[:180]
+def geography(e,src):
+ loc=e.get('location');loc=loc if isinstance(loc,dict) else {'name':loc} if isinstance(loc,str) else {}
+ a=loc.get('address');a=a if isinstance(a,dict) else {'streetAddress':a} if isinstance(a,str) else {}
+ town=a.get('addressLocality'); region=next((r for r in REGIONS if geo_norm(r)==geo_norm(a.get('addressRegion'))),None)
+ hint=region or src.get('region'); province=geo_norm(a.get('addressRegion')) if not region else ''
+ for value in (town,loc.get('name'),a.get('streetAddress')):
+  if not isinstance(value,str):continue
+  # Only exact names or comma-separated address components; no title guessing.
+  for part in [value]+value.split(','):
+   part=re.sub(r'^\s*\d{5}\s+','',part.strip());part=re.sub(r'\s*\([^)]*\)\s*$','',part)
+   matches=GEO.get(geo_norm(part),[])
+   matches=[m for m in matches if (not hint or m[1]==hint) and (not province or province in (geo_norm(m[2]),geo_norm(m[3])))]
+   if len(matches)==1:return (*matches[0][:3],loc,a)
+ if isinstance(town,str) and town.strip() and hint in REGIONS:return town,hint,'',loc,a
+ raise ValueError('comune mancante o ambiguo' if not town else 'regione non riconosciuta')
 def approved_poster(e,url,src):
  # Only explicitly approved, event-specific poster URLs; never assume image metadata grants rights.
  entries=src.get('approvedPosters',{})
@@ -82,10 +115,9 @@ def approved_poster(e,url,src):
   return {'posterUrl':approved,'posterAuthorized':True}
  return {}
 def convert(e,url,src):
- name=e.get('name');loc=e.get('location');loc=loc if isinstance(loc,dict) else {};a=loc.get('address');a=a if isinstance(a,dict) else {};town=a.get('addressLocality');region=a.get('addressRegion');region=next((r for r in REGIONS if norm(r)==norm(region)),None) or src.get('region');start=str(e.get('startDate',''))[:10];end=str(e.get('endDate') or start)[:10]
+ name=e.get('name');start=str(e.get('startDate',''))[:10];end=str(e.get('endDate') or start)[:10]
  if not isinstance(name,str) or not name.strip():raise ValueError('titolo mancante')
- if not isinstance(town,str) or not town.strip():raise ValueError('comune mancante')
- if region not in REGIONS:raise ValueError('regione non riconosciuta')
+ town,region,province,loc,a=geography(e,src)
  try:dt.date.fromisoformat(start);dt.date.fromisoformat(end)
  except ValueError:raise ValueError("data non valida")
  if end<start:raise ValueError("intervallo non valido")
@@ -107,7 +139,7 @@ def convert(e,url,src):
  def clean(v):
   return ' '.join(html.unescape(re.sub(r'<[^>]+>',' ',v)).split())[:300] if isinstance(v,str) else ''
  org=e.get('organizer');org=org if isinstance(org,dict) else {}
- extra={k:v for k,v in dict(address=clean(a.get('streetAddress')),province=clean(a.get('addressRegion')) if norm(a.get('addressRegion'))!=norm(region) else '',organizer=clean(org.get('name')),phone=clean(org.get('telephone')),email=clean(org.get('email')),hours=' – '.join(x for x in [clean(schedule.get('startTime')),clean(schedule.get('endTime'))] if x)).items() if v}
+ extra={k:v for k,v in dict(address=clean(a.get('streetAddress')),province=province,organizer=clean(org.get('name')),phone=clean(org.get('telephone')),email=clean(org.get('email')),hours=' – '.join(x for x in [clean(schedule.get('startTime')),clean(schedule.get('endTime'))] if x)).items() if v}
  return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description,source=link,sourceName=src['name'],**extra,**approved_poster(e,url,src))
 def enrich(event, page, url, src):
  # Match the exact event, never transfer information from unrelated listings.
@@ -132,6 +164,7 @@ def enrich(event, page, url, src):
  return event
 
 def main():
+ load_geo()
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
   found=set();errors=[];visited=set();detail_pages={};raw_count=0;rejected=0;reasons=Counter();queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
@@ -149,7 +182,8 @@ def main():
    for raw in page.events():
     raw_count+=1
     try:e=convert(raw,actual,src)
-    except (TypeError,ValueError,AttributeError) as ex:reasons[str(ex)[:100]]+=1;e=None
+    except (TypeError,ValueError,AttributeError) as ex:
+     reasons[str(ex)[:100]]+=1;e=None
     if not e:rejected+=1;continue
     if e.get('cancelled'):cancelled.add(e['id'])
     else:
@@ -185,5 +219,5 @@ def main():
   report.append(dict(detailPages=checked,enriched=enriched,name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,rejectionReasons=dict(reasons),posters=sum(bool(events[k].get("posterAuthorized") and events[k].get("posterUrl")) for k in found),errors=list(dict.fromkeys(errors))[:8]))
  for k in cancelled:events.pop(k,None)
  (ROOT/'eventi.json').write_text(json.dumps(sorted(events.values(),key=lambda e:e['start']),ensure_ascii=False,indent=2)+'\n')
- (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),posters=sum(bool(e.get("posterAuthorized") and e.get("posterUrl")) for e in events.values()),regions={r:sum(e.get("region")==r for e in events.values()) for r in REGIONS},sources=report),ensure_ascii=False,indent=2)+'\n')
+ (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),geographyReference=GEO_STATUS,posters=sum(bool(e.get("posterAuthorized") and e.get("posterUrl")) for e in events.values()),regions={r:sum(e.get("region")==r for e in events.values()) for r in REGIONS},sources=report),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
