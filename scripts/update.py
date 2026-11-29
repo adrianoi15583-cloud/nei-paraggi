@@ -6,7 +6,7 @@ TODAY=dt.datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
 UA='NeiParaggiCalendar/1.0'
 import html
 import time, xml.etree.ElementTree as ET
-from collections import deque
+from collections import deque, Counter
 last_request={}
 class Parser(HTMLParser):
  def __init__(self): super().__init__(); self.active=False; self.buf=''; self.data=[]; self.links=[]; self.feeds=[]
@@ -36,7 +36,9 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
  def redirect_request(self, req, fp, code, msg, headers, newurl):return None
 opener=urllib.request.build_opener(NoRedirect())
 robots={}
-def fetch(url):
+def fetch(url, hops=0):
+ if hops>5:raise ValueError("Troppi redirect")
+ if urllib.parse.urlsplit(url).scheme != "https":raise ValueError("URL non HTTPS")
  p=urllib.parse.urlsplit(url);base=p.scheme+'://'+p.netloc
  if base not in robots:
   r=urllib.robotparser.RobotFileParser(base+'/robots.txt')
@@ -51,10 +53,14 @@ def fetch(url):
  if delay>15:raise ValueError('Crawl-delay troppo elevato per questo aggiornamento')
  time.sleep(max(0,delay-(time.monotonic()-last_request.get(base,0))))
  last_request[base]=time.monotonic()
- with opener.open(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=12) as r:
-  if r.geturl()!=url and not robots[base].can_fetch(UA,r.geturl()):raise ValueError('Redirect non consentito')
-  body=r.read(3000000).decode('utf-8','replace')
- page=Parser().parse(body)
+ try:
+  with opener.open(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=20) as r:
+   body=r.read(3000000).decode('utf-8','replace')
+ except urllib.error.HTTPError as ex:
+  if ex.code in (301,302,303,307,308) and ex.headers.get('Location'):
+   return fetch(urllib.parse.urljoin(url,ex.headers['Location']),hops+1)
+  raise
+ page=Parser().parse(body);page.url=url
  if body.lstrip().startswith('<?xml') or body.lstrip().startswith(('<rss','<feed')):
   try:
    root=ET.fromstring(body)
@@ -77,13 +83,15 @@ def approved_poster(e,url,src):
  return {}
 def convert(e,url,src):
  name=e.get('name');loc=e.get('location');loc=loc if isinstance(loc,dict) else {};a=loc.get('address');a=a if isinstance(a,dict) else {};town=a.get('addressLocality');region=a.get('addressRegion');region=next((r for r in REGIONS if norm(r)==norm(region)),None) or src.get('region');start=str(e.get('startDate',''))[:10];end=str(e.get('endDate') or start)[:10]
- if not all(isinstance(x,str) and x.strip() for x in [name,town,region]):return
+ if not isinstance(name,str) or not name.strip():raise ValueError('titolo mancante')
+ if not isinstance(town,str) or not town.strip():raise ValueError('comune mancante')
+ if region not in REGIONS:raise ValueError('regione non riconosciuta')
  try:dt.date.fromisoformat(start);dt.date.fromisoformat(end)
- except ValueError:return
- if end<start:return
+ except ValueError:raise ValueError("data non valida")
+ if end<start:raise ValueError("intervallo non valido")
  key=hashlib.sha256((norm(name)+'|'+norm(town)+'|'+start).encode()).hexdigest()[:20]
  if 'Cancelled' in str(e.get('eventStatus')) or 'Postponed' in str(e.get('eventStatus')):return {'id':key,'cancelled':True}
- if end<TODAY:return
+ if end<TODAY:raise ValueError("evento passato")
  geo=loc.get('geo') or {};lat=lon=None
  try:
   lat=float(geo['latitude']);lon=float(geo['longitude'])
@@ -106,7 +114,7 @@ def enrich(event, page, url, src):
  for raw in page.events():
   if norm(raw.get('name')) != norm(event['name']):continue
   if str(raw.get('startDate',''))[:10] != event['start']:continue
-  candidate=convert(raw,url,src)
+  candidate=convert(raw,actual,src)
   if not candidate or candidate.get('cancelled') or norm(candidate.get('town'))!=norm(event['town']):continue
   for k in ('address','organizer','phone','email','hours','posterUrl','posterAuthorized'):
    if candidate.get(k):event[k]=candidate[k]
@@ -126,7 +134,7 @@ def enrich(event, page, url, src):
 def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
-  found=set();errors=[];visited=set();detail_pages={};raw_count=0;rejected=0;queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
+  found=set();errors=[];visited=set();detail_pages={};raw_count=0;rejected=0;reasons=Counter();queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
   while queue and len(visited)<(10 if src.get("candidate") else 24):
    url,depth=queue.popleft()
    if url in visited:continue
@@ -137,10 +145,11 @@ def main():
     if depth==0 or getattr(ex,'code',None) in (403,429,503):break
     continue
    detail_pages[url]=page
+   actual=page.url
    for raw in page.events():
     raw_count+=1
-    try:e=convert(raw,url,src)
-    except (TypeError,ValueError,AttributeError):e=None
+    try:e=convert(raw,actual,src)
+    except (TypeError,ValueError,AttributeError) as ex:reasons[str(ex)[:100]]+=1;e=None
     if not e:rejected+=1;continue
     if e.get('cancelled'):cancelled.add(e['id'])
     else:
@@ -151,18 +160,18 @@ def main():
    if depth>=2:continue
    candidates=[]
    for href in page.feeds+page.links:
-    link=urllib.parse.urljoin(url,href).split('#')[0];parts=urllib.parse.urlsplit(link)
-    if parts.scheme!='https' or parts.netloc!=base or link in visited:continue
+    link=urllib.parse.urljoin(actual,href).split('#')[0];parts=urllib.parse.urlsplit(link)
+    if parts.scheme!='https' or parts.netloc.removeprefix("www.")!=urllib.parse.urlsplit(actual).netloc.removeprefix("www.") or link in visited:continue
     if re.search(r'\.(jpg|png|pdf|zip|webp|svg)$',parts.path,re.I):continue
     if href in page.feeds or re.search(r'sagr|fest|event|mercatin|fier|manifestaz|appuntament|calendari|weekend|feed|rss',parts.path,re.I):candidates.append(link)
    for link in dict.fromkeys(candidates):
     if len(queue)<60:queue.append((link,depth+1))
   checked=0;enriched=0
-  for key in sorted(found):
+  for key in sorted(found | {k for k,e in events.items() if e.get("sourceName")==src["name"]}):
    event=events[key];url=event.get('source','');parts=urllib.parse.urlsplit(url)
-   if parts.scheme!='https' or parts.netloc!=base:continue
+   if parts.scheme!='https' or parts.netloc.removeprefix('www.')!=base.removeprefix('www.'):continue
    if url not in detail_pages:
-    if checked>=12:continue
+    if checked>=24:continue
     checked+=1
     try:detail_pages[url]=fetch(url)
     except Exception as ex:
@@ -173,8 +182,8 @@ def main():
     enrich(event,detail_pages[url],url,src)
     enriched+=bool(event.get('detailSource'))
    except (ValueError,TypeError,AttributeError):continue
-  report.append(dict(detailPages=checked,enriched=enriched,name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,errors=list(dict.fromkeys(errors))[:8]))
+  report.append(dict(detailPages=checked,enriched=enriched,name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,rejectionReasons=dict(reasons),posters=sum(bool(events[k].get("posterAuthorized") and events[k].get("posterUrl")) for k in found),errors=list(dict.fromkeys(errors))[:8]))
  for k in cancelled:events.pop(k,None)
  (ROOT/'eventi.json').write_text(json.dumps(sorted(events.values(),key=lambda e:e['start']),ensure_ascii=False,indent=2)+'\n')
- (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),regions={r:sum(e.get("region")==r for e in events.values()) for r in REGIONS},sources=report),ensure_ascii=False,indent=2)+'\n')
+ (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),posters=sum(bool(e.get("posterAuthorized") and e.get("posterUrl")) for e in events.values()),regions={r:sum(e.get("region")==r for e in events.values()) for r in REGIONS},sources=report),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
