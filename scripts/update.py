@@ -101,10 +101,32 @@ def convert(e,url,src):
  org=e.get('organizer');org=org if isinstance(org,dict) else {}
  extra={k:v for k,v in dict(address=clean(a.get('streetAddress')),province=clean(a.get('addressRegion')) if norm(a.get('addressRegion'))!=norm(region) else '',organizer=clean(org.get('name')),phone=clean(org.get('telephone')),email=clean(org.get('email')),hours=' – '.join(x for x in [clean(schedule.get('startTime')),clean(schedule.get('endTime'))] if x)).items() if v}
  return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description,source=link,sourceName=src['name'],**extra,**approved_poster(e,url,src))
+def enrich(event, page, url, src):
+ # Match the exact event, never transfer information from unrelated listings.
+ for raw in page.events():
+  if norm(raw.get('name')) != norm(event['name']):continue
+  if str(raw.get('startDate',''))[:10] != event['start']:continue
+  candidate=convert(raw,url,src)
+  if not candidate or candidate.get('cancelled') or norm(candidate.get('town'))!=norm(event['town']):continue
+  for k in ('address','organizer','phone','email','hours','posterUrl','posterAuthorized'):
+   if candidate.get(k):event[k]=candidate[k]
+  if candidate.get('cost')!='Da verificare':event['cost']=candidate['cost']
+  # Publish a factual summary rather than copying editorial prose.
+  performers=raw.get('performer') or []; performers=performers if isinstance(performers,list) else [performers]
+  names=[str(x.get('name'))[:120] for x in performers if isinstance(x,dict) and x.get('name')]
+  children=raw.get('subEvent') or []; children=children if isinstance(children,list) else [children]
+  program=[str(x['name'])[:180] for x in children if isinstance(x,dict) and isinstance(x.get('name'),str)]
+  if names:program.append('Artisti: '+', '.join(names)[:300])
+  if program:event['program']=program[:20]
+  event['description']=event['name']+' si svolge a '+event['town']+'.'+(' Organizzazione: '+event['organizer']+'.' if event.get('organizer') else '')
+  event['detailSource']=url
+  break
+ return event
+
 def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
-  found=set();errors=[];visited=set();raw_count=0;rejected=0;queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
+  found=set();errors=[];visited=set();detail_pages={};raw_count=0;rejected=0;queue=deque([(src['url'],0)]);base=urllib.parse.urlsplit(src['url']).netloc
   while queue and len(visited)<(10 if src.get("candidate") else 24):
    url,depth=queue.popleft()
    if url in visited:continue
@@ -114,6 +136,7 @@ def main():
     errors.append(str(ex)[:160])
     if depth==0 or getattr(ex,'code',None) in (403,429,503):break
     continue
+   detail_pages[url]=page
    for raw in page.events():
     raw_count+=1
     try:e=convert(raw,url,src)
@@ -124,7 +147,7 @@ def main():
      previous=events.get(e['id'],{})
      if previous.get('posterAuthorized') is True and previous.get('source')==e.get('source') and not e.get('posterUrl'):
       e.update(posterAuthorized=True,posterUrl=previous.get('posterUrl'))
-     events[e['id']]=e;found.add(e['id'])
+     events[e['id']]={**previous,**e};found.add(e['id'])
    if depth>=2:continue
    candidates=[]
    for href in page.feeds+page.links:
@@ -134,7 +157,23 @@ def main():
     if href in page.feeds or re.search(r'sagr|fest|event|mercatin|fier|manifestaz|appuntament|calendari|weekend|feed|rss',parts.path,re.I):candidates.append(link)
    for link in dict.fromkeys(candidates):
     if len(queue)<60:queue.append((link,depth+1))
-  report.append(dict(name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,errors=list(dict.fromkeys(errors))[:8]))
+  checked=0;enriched=0
+  for key in sorted(found):
+   event=events[key];url=event.get('source','');parts=urllib.parse.urlsplit(url)
+   if parts.scheme!='https' or parts.netloc!=base:continue
+   if url not in detail_pages:
+    if checked>=12:continue
+    checked+=1
+    try:detail_pages[url]=fetch(url)
+    except Exception as ex:
+     errors.append(str(ex)[:160])
+     if getattr(ex,'code',None) in (403,429,503):break
+     continue
+   try:
+    enrich(event,detail_pages[url],url,src)
+    enriched+=bool(event.get('detailSource'))
+   except (ValueError,TypeError,AttributeError):continue
+  report.append(dict(detailPages=checked,enriched=enriched,name=src['name'],found=len(found),pages=len(visited),structured=raw_count,rejected=rejected,errors=list(dict.fromkeys(errors))[:8]))
  for k in cancelled:events.pop(k,None)
  (ROOT/'eventi.json').write_text(json.dumps(sorted(events.values(),key=lambda e:e['start']),ensure_ascii=False,indent=2)+'\n')
  (ROOT/'aggiornamento.json').write_text(json.dumps(dict(date=dt.datetime.now(dt.timezone.utc).isoformat(),total=len(events),regions={r:sum(e.get("region")==r for e in events.values()) for r in REGIONS},sources=report),ensure_ascii=False,indent=2)+'\n')
