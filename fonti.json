@@ -50,6 +50,31 @@
     "url": "https://sagritaly.com/"
   },
   {
+    "name": "Solo Sagre",
+    "url": "https://www.solosagre.it/",
+    "candidate": true
+  },
+  {
+    "name": "Trova Sagre",
+    "url": "https://www.trovasagre.com/",
+    "candidate": true
+  },
+  {
+    "name": "Tutto Festa",
+    "url": "https://www.tuttofesta.net/",
+    "candidate": true
+  },
+  {
+    "name": "Feste in Paese",
+    "url": "https://www.festeinpaese.it/",
+    "candidate": true
+  },
+  {
+    "name": "UNPLI",
+    "url": "https://www.unpli.info/",
+    "candidate": true
+  },
+  {
     "name": "Turismo Abruzzo",
     "url": "https://abruzzoturismo.it/",
     "region": "Abruzzo",
