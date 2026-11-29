@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-29T15:02:28.990450+00:00",
-  "total": 83,
+  "date": "2026-11-29T15:19:19.227774+00:00",
+  "total": 163,
+  "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
-    "Abruzzo": 2,
-    "Basilicata": 0,
-    "Calabria": 0,
+    "Abruzzo": 3,
+    "Basilicata": 2,
+    "Calabria": 1,
     "Campania": 1,
-    "Emilia-Romagna": 3,
+    "Emilia-Romagna": 4,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 60,
+    "Lazio": 134,
     "Liguria": 0,
-    "Lombardia": 0,
+    "Lombardia": 1,
     "Marche": 1,
     "Molise": 1,
     "Piemonte": 4,
@@ -26,15 +27,16 @@
   },
   "sources": [
     {
-      "detailPages": 0,
+      "detailPages": 19,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 0,
+      "found": 74,
       "pages": 24,
       "structured": 412,
-      "rejected": 412,
+      "rejected": 299,
       "rejectionReasons": {
-        "comune mancante": 412
+        "comune mancante o ambiguo": 82,
+        "evento passato": 217
       },
       "posters": 0,
       "errors": []
@@ -134,7 +136,7 @@
       "enriched": 0,
       "name": "Sagriamo",
       "found": 0,
-      "pages": 1,
+      "pages": 6,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -157,17 +159,19 @@
     },
     {
       "detailPages": 0,
-      "enriched": 0,
+      "enriched": 6,
       "name": "Sagritaly",
-      "found": 0,
+      "found": 6,
       "pages": 24,
-      "structured": 9,
-      "rejected": 9,
+      "structured": 7,
+      "rejected": 1,
       "rejectionReasons": {
-        "regione non riconosciuta": 9
+        "regione non riconosciuta": 1
       },
       "posters": 0,
-      "errors": []
+      "errors": [
+        "<urlopen error timed out>"
+      ]
     },
     {
       "detailPages": 0,
@@ -200,7 +204,7 @@
       "enriched": 0,
       "name": "Tutto Festa",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -296,7 +300,7 @@
       "structured": 7,
       "rejected": 7,
       "rejectionReasons": {
-        "comune mancante": 7
+        "comune mancante o ambiguo": 7
       },
       "posters": 0,
       "errors": []
@@ -318,7 +322,7 @@
       "enriched": 0,
       "name": "Turismo Liguria",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -430,7 +434,7 @@
       "structured": 3,
       "rejected": 3,
       "rejectionReasons": {
-        "comune mancante": 3
+        "comune mancante o ambiguo": 3
       },
       "posters": 0,
       "errors": []
