@@ -158,7 +158,7 @@ def enrich(event, page, url, src):
   program=[str(x['name'])[:180] for x in children if isinstance(x,dict) and isinstance(x.get('name'),str)]
   if names:program.append('Artisti: '+', '.join(names)[:300])
   if program:event['program']=program[:20]
-  event['description']=event['name']+' si svolge a '+event['town']+'.'+(' Organizzazione: '+event['organizer']+'.' if event.get('organizer') else '')
+  if len(candidate.get('description',''))>len(event.get('description','')):event['description']=candidate['description']
   event['detailSource']=url
   break
  return event
@@ -190,6 +190,7 @@ def main():
      previous=events.get(e['id'],{})
      if previous.get('posterAuthorized') is True and previous.get('source')==e.get('source') and not e.get('posterUrl'):
       e.update(posterAuthorized=True,posterUrl=previous.get('posterUrl'))
+     if len(previous.get('description',''))>len(e.get('description','')):e['description']=previous['description']
      events[e['id']]={**previous,**e};found.add(e['id'])
    if depth>=2:continue
    candidates=[]
