@@ -96,7 +96,11 @@ def convert(e,url,src):
  weekdays=[i for i,n in enumerate(['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']) if any(str(d).endswith(n) for d in days)]
  offers=e.get('offers');offers=offers if isinstance(offers,dict) else {}
  cost='Gratuito' if e.get('isAccessibleForFree') is True or str(offers.get('price')) in ('0','0.0','0.00') else 'Da verificare'
- return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description or f'{cat}: appuntamento a {town}. Consulta la fonte per programma, orari e conferma.',source=link,sourceName=src['name'],**approved_poster(e,url,src))
+ def clean(v):
+  return ' '.join(html.unescape(re.sub(r'<[^>]+>',' ',v)).split())[:300] if isinstance(v,str) else ''
+ org=e.get('organizer');org=org if isinstance(org,dict) else {}
+ extra={k:v for k,v in dict(address=clean(a.get('streetAddress')),province=clean(a.get('addressRegion')) if norm(a.get('addressRegion'))!=norm(region) else '',organizer=clean(org.get('name')),phone=clean(org.get('telephone')),email=clean(org.get('email')),hours=' – '.join(x for x in [clean(schedule.get('startTime')),clean(schedule.get('endTime'))] if x)).items() if v}
+ return dict(id=key,name=name,town=town,region=region,start=start,end=end,lat=lat,lon=lon,category=cat,icon={'Sagre':'🍴','Mercatini':'🛍️','Feste':'🎉','Cultura':'🏛️'}[cat],weekdays=weekdays, scheduleUncertain=(cat=='Mercatini' and start!=end and not weekdays),cost=cost,description=description,source=link,sourceName=src['name'],**extra,**approved_poster(e,url,src))
 def main():
  old=json.loads((ROOT/'eventi.json').read_text());events={e['id']:e for e in old if e.get('source') and e['end']>=TODAY};report=[];cancelled=set()
  for src in json.loads((ROOT/'fonti.json').read_text()):
