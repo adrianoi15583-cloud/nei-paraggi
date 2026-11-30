@@ -1,57 +1,55 @@
 {
-  "date": "2026-11-29T16:23:33.289481+00:00",
-  "total": 164,
+  "date": "2026-11-30T05:25:47.138346+00:00",
+  "total": 137,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
-    "Abruzzo": 3,
-    "Basilicata": 2,
-    "Calabria": 1,
-    "Campania": 1,
-    "Emilia-Romagna": 4,
+    "Abruzzo": 1,
+    "Basilicata": 1,
+    "Calabria": 2,
+    "Campania": 3,
+    "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 134,
+    "Lazio": 108,
     "Liguria": 0,
-    "Lombardia": 1,
-    "Marche": 1,
-    "Molise": 1,
+    "Lombardia": 0,
+    "Marche": 0,
+    "Molise": 2,
     "Piemonte": 4,
-    "Puglia": 2,
-    "Sardegna": 0,
+    "Puglia": 1,
+    "Sardegna": 1,
     "Sicilia": 0,
-    "Toscana": 4,
+    "Toscana": 2,
     "Trentino-Alto Adige": 0,
-    "Umbria": 0,
-    "Valle d’Aosta": 0,
-    "Veneto": 6
+    "Umbria": 1,
+    "Valle d’Aosta": 1,
+    "Veneto": 5
   },
   "sources": [
     {
-      "detailPages": 19,
+      "detailPages": 12,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 74,
+      "found": 43,
       "pages": 24,
-      "structured": 412,
-      "rejected": 299,
+      "structured": 404,
+      "rejected": 340,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 82,
-        "evento passato": 217
+        "evento passato": 260,
+        "comune mancante o ambiguo": 80
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 6,
-      "enriched": 28,
+      "detailPages": 3,
+      "enriched": 25,
       "name": "DiZona",
-      "found": 24,
+      "found": 22,
       "pages": 24,
-      "structured": 25,
-      "rejected": 1,
-      "rejectionReasons": {
-        "evento passato": 1
-      },
+      "structured": 22,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -68,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 9,
-      "enriched": 32,
+      "detailPages": 3,
+      "enriched": 38,
       "name": "Lazio Eventi",
-      "found": 10,
+      "found": 24,
       "pages": 24,
-      "structured": 19,
+      "structured": 32,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -90,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -109,21 +107,19 @@
     },
     {
       "detailPages": 0,
-      "enriched": 0,
+      "enriched": 6,
       "name": "Sagr.it",
-      "found": 0,
+      "found": 6,
       "pages": 24,
       "structured": 6,
-      "rejected": 6,
-      "rejectionReasons": {
-        "evento passato": 6
-      },
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 1,
-      "enriched": 23,
+      "detailPages": 0,
+      "enriched": 22,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -161,14 +157,14 @@
     },
     {
       "detailPages": 1,
-      "enriched": 7,
+      "enriched": 2,
       "name": "Sagritaly",
-      "found": 6,
+      "found": 2,
       "pages": 24,
-      "structured": 7,
-      "rejected": 1,
+      "structured": 6,
+      "rejected": 4,
       "rejectionReasons": {
-        "regione non riconosciuta": 1
+        "evento passato": 4
       },
       "posters": 0,
       "errors": [
@@ -433,10 +429,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 3,
-      "rejected": 3,
+      "structured": 5,
+      "rejected": 5,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 3
+        "comune mancante o ambiguo": 5
       },
       "posters": 0,
       "errors": []
