@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30T05:25:47.138346+00:00",
-  "total": 137,
+  "date": "2026-11-30T18:08:03.752890+00:00",
+  "total": 145,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,16 +10,16 @@
     "Campania": 3,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 108,
+    "Lazio": 113,
     "Liguria": 0,
-    "Lombardia": 0,
+    "Lombardia": 1,
     "Marche": 0,
     "Molise": 2,
-    "Piemonte": 4,
+    "Piemonte": 5,
     "Puglia": 1,
     "Sardegna": 1,
     "Sicilia": 0,
-    "Toscana": 2,
+    "Toscana": 3,
     "Trentino-Alto Adige": 0,
     "Umbria": 1,
     "Valle d’Aosta": 1,
@@ -27,27 +27,27 @@
   },
   "sources": [
     {
-      "detailPages": 12,
+      "detailPages": 8,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 43,
+      "found": 46,
       "pages": 24,
-      "structured": 404,
-      "rejected": 340,
+      "structured": 410,
+      "rejected": 321,
       "rejectionReasons": {
-        "evento passato": 260,
-        "comune mancante o ambiguo": 80
+        "comune mancante o ambiguo": 78,
+        "evento passato": 243
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 3,
-      "enriched": 25,
+      "detailPages": 24,
+      "enriched": 24,
       "name": "DiZona",
-      "found": 22,
-      "pages": 24,
-      "structured": 22,
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -156,15 +156,15 @@
       ]
     },
     {
-      "detailPages": 1,
-      "enriched": 2,
+      "detailPages": 2,
+      "enriched": 7,
       "name": "Sagritaly",
-      "found": 2,
+      "found": 5,
       "pages": 24,
       "structured": 6,
-      "rejected": 4,
+      "rejected": 1,
       "rejectionReasons": {
-        "evento passato": 4
+        "regione non riconosciuta": 1
       },
       "posters": 0,
       "errors": [
@@ -228,7 +228,7 @@
       "enriched": 0,
       "name": "UNPLI",
       "found": 0,
-      "pages": 9,
+      "pages": 6,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -349,7 +349,9 @@
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "The read operation timed out"
+      ]
     },
     {
       "detailPages": 0,
@@ -466,7 +468,7 @@
       "enriched": 0,
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
