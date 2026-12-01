@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01T17:33:01.017851+00:00",
-  "total": 524,
+  "date": "2026-12-01T18:04:21.672563+00:00",
+  "total": 527,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 7,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 488,
+    "Lazio": 491,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
@@ -42,12 +42,12 @@
       "errors": []
     },
     {
-      "detailPages": 24,
-      "enriched": 24,
+      "detailPages": 10,
+      "enriched": 32,
       "name": "DiZona",
-      "found": 0,
-      "pages": 1,
-      "structured": 0,
+      "found": 22,
+      "pages": 24,
+      "structured": 22,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -66,8 +66,8 @@
       "errors": []
     },
     {
-      "detailPages": 4,
-      "enriched": 46,
+      "detailPages": 5,
+      "enriched": 47,
       "name": "Lazio Eventi",
       "found": 22,
       "pages": 24,
@@ -156,18 +156,20 @@
       ]
     },
     {
-      "detailPages": 0,
+      "detailPages": 1,
       "enriched": 7,
       "name": "Sagritaly",
-      "found": 7,
+      "found": 6,
       "pages": 24,
-      "structured": 10,
-      "rejected": 3,
+      "structured": 7,
+      "rejected": 1,
       "rejectionReasons": {
-        "regione non riconosciuta": 3
+        "regione non riconosciuta": 1
       },
       "posters": 0,
-      "errors": []
+      "errors": [
+        "<urlopen error timed out>"
+      ]
     },
     {
       "detailPages": 0,
@@ -464,7 +466,7 @@
       "enriched": 0,
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
