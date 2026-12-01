@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01T17:07:53.913056+00:00",
+  "date": "2026-12-01T17:33:01.017851+00:00",
   "total": 524,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
@@ -156,20 +156,18 @@
       ]
     },
     {
-      "detailPages": 1,
+      "detailPages": 0,
       "enriched": 7,
       "name": "Sagritaly",
-      "found": 6,
+      "found": 7,
       "pages": 24,
-      "structured": 9,
+      "structured": 10,
       "rejected": 3,
       "rejectionReasons": {
         "regione non riconosciuta": 3
       },
       "posters": 0,
-      "errors": [
-        "<urlopen error timed out>"
-      ]
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -300,7 +298,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'emiliaromagnaturismo.it'. (_ssl.c:10"
+        "HTTP Error 301: Moved Permanently"
       ]
     },
     {
