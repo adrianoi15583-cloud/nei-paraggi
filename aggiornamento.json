@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01T18:04:21.672563+00:00",
-  "total": 527,
+  "date": "2026-12-02T06:15:32.952860+00:00",
+  "total": 525,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 7,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 491,
+    "Lazio": 489,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 5,
-      "enriched": 47,
+      "detailPages": 4,
+      "enriched": 45,
       "name": "Lazio Eventi",
-      "found": 22,
+      "found": 21,
       "pages": 24,
-      "structured": 31,
+      "structured": 30,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -157,7 +157,7 @@
     },
     {
       "detailPages": 1,
-      "enriched": 7,
+      "enriched": 6,
       "name": "Sagritaly",
       "found": 6,
       "pages": 24,
@@ -220,7 +220,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "HTTP Error 301: Moved Permanently"
+        "The read operation timed out"
       ]
     },
     {
@@ -429,10 +429,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 4,
-      "rejected": 4,
+      "structured": 6,
+      "rejected": 6,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 4
+        "comune mancante o ambiguo": 6
       },
       "posters": 0,
       "errors": []
@@ -466,7 +466,7 @@
       "enriched": 0,
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
