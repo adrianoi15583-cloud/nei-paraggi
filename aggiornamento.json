@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02T06:15:32.952860+00:00",
-  "total": 525,
+  "date": "2026-12-03T06:24:45.460458+00:00",
+  "total": 654,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,14 +10,14 @@
     "Campania": 7,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 489,
+    "Lazio": 618,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
     "Molise": 2,
-    "Piemonte": 5,
+    "Piemonte": 4,
     "Puglia": 1,
-    "Sardegna": 1,
+    "Sardegna": 2,
     "Sicilia": 1,
     "Toscana": 3,
     "Trentino-Alto Adige": 0,
@@ -30,20 +30,20 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 375,
+      "found": 489,
       "pages": 24,
-      "structured": 500,
-      "rejected": 76,
+      "structured": 670,
+      "rejected": 117,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 74,
+        "comune mancante o ambiguo": 115,
         "evento passato": 2
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 10,
-      "enriched": 32,
+      "detailPages": 12,
+      "enriched": 34,
       "name": "DiZona",
       "found": 22,
       "pages": 24,
@@ -67,11 +67,11 @@
     },
     {
       "detailPages": 4,
-      "enriched": 45,
+      "enriched": 52,
       "name": "Lazio Eventi",
-      "found": 21,
+      "found": 28,
       "pages": 24,
-      "structured": 30,
+      "structured": 36,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -118,14 +118,16 @@
       "errors": []
     },
     {
-      "detailPages": 5,
+      "detailPages": 6,
       "enriched": 27,
       "name": "Sagre Autentiche",
-      "found": 22,
+      "found": 21,
       "pages": 24,
       "structured": 22,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "rejected": 1,
+      "rejectionReasons": {
+        "evento passato": 1
+      },
       "posters": 0,
       "errors": []
     },
@@ -156,15 +158,15 @@
       ]
     },
     {
-      "detailPages": 1,
-      "enriched": 6,
+      "detailPages": 2,
+      "enriched": 7,
       "name": "Sagritaly",
-      "found": 6,
+      "found": 5,
       "pages": 24,
       "structured": 7,
-      "rejected": 1,
+      "rejected": 2,
       "rejectionReasons": {
-        "regione non riconosciuta": 1
+        "regione non riconosciuta": 2
       },
       "posters": 0,
       "errors": [
@@ -220,7 +222,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "The read operation timed out"
+        "HTTP Error 301: Moved Permanently"
       ]
     },
     {
@@ -429,10 +431,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 6,
-      "rejected": 6,
+      "structured": 7,
+      "rejected": 7,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 6
+        "comune mancante o ambiguo": 7
       },
       "posters": 0,
       "errors": []
