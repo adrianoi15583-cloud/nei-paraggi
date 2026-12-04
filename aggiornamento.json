@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03T06:24:45.460458+00:00",
-  "total": 654,
+  "date": "2026-12-04T05:19:11.174611+00:00",
+  "total": 721,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 7,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 618,
+    "Lazio": 685,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
@@ -30,20 +30,20 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 489,
+      "found": 496,
       "pages": 24,
-      "structured": 670,
-      "rejected": 117,
+      "structured": 680,
+      "rejected": 119,
       "rejectionReasons": {
         "comune mancante o ambiguo": 115,
-        "evento passato": 2
+        "evento passato": 4
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 12,
-      "enriched": 34,
+      "detailPages": 18,
+      "enriched": 40,
       "name": "DiZona",
       "found": 22,
       "pages": 24,
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 4,
-      "enriched": 52,
+      "detailPages": 6,
+      "enriched": 77,
       "name": "Lazio Eventi",
-      "found": 28,
+      "found": 47,
       "pages": 24,
-      "structured": 36,
+      "structured": 55,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -118,16 +118,14 @@
       "errors": []
     },
     {
-      "detailPages": 6,
+      "detailPages": 5,
       "enriched": 27,
       "name": "Sagre Autentiche",
-      "found": 21,
+      "found": 22,
       "pages": 24,
       "structured": 22,
-      "rejected": 1,
-      "rejectionReasons": {
-        "evento passato": 1
-      },
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -158,12 +156,12 @@
       ]
     },
     {
-      "detailPages": 2,
+      "detailPages": 1,
       "enriched": 7,
       "name": "Sagritaly",
-      "found": 5,
+      "found": 6,
       "pages": 24,
-      "structured": 7,
+      "structured": 8,
       "rejected": 2,
       "rejectionReasons": {
         "regione non riconosciuta": 2
@@ -431,10 +429,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 7,
-      "rejected": 7,
+      "structured": 4,
+      "rejected": 4,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 7
+        "comune mancante o ambiguo": 4
       },
       "posters": 0,
       "errors": []
