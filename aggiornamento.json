@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04T05:19:11.174611+00:00",
-  "total": 721,
+  "date": "2026-12-05T05:11:16.386663+00:00",
+  "total": 764,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 7,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 685,
+    "Lazio": 728,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
@@ -30,26 +30,28 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 496,
+      "found": 521,
       "pages": 24,
-      "structured": 680,
-      "rejected": 119,
+      "structured": 728,
+      "rejected": 135,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 115,
-        "evento passato": 4
+        "comune mancante o ambiguo": 125,
+        "evento passato": 10
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 18,
-      "enriched": 40,
+      "detailPages": 24,
+      "enriched": 46,
       "name": "DiZona",
-      "found": 22,
+      "found": 23,
       "pages": 24,
-      "structured": 22,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 26,
+      "rejected": 1,
+      "rejectionReasons": {
+        "evento passato": 1
+      },
       "posters": 0,
       "errors": []
     },
@@ -67,13 +69,15 @@
     },
     {
       "detailPages": 6,
-      "enriched": 77,
+      "enriched": 70,
       "name": "Lazio Eventi",
-      "found": 47,
+      "found": 43,
       "pages": 24,
-      "structured": 55,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 52,
+      "rejected": 6,
+      "rejectionReasons": {
+        "evento passato": 6
+      },
       "posters": 0,
       "errors": []
     },
@@ -88,7 +92,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -156,15 +160,15 @@
       ]
     },
     {
-      "detailPages": 1,
-      "enriched": 7,
+      "detailPages": 2,
+      "enriched": 6,
       "name": "Sagritaly",
-      "found": 6,
+      "found": 5,
       "pages": 24,
-      "structured": 8,
-      "rejected": 2,
+      "structured": 6,
+      "rejected": 1,
       "rejectionReasons": {
-        "regione non riconosciuta": 2
+        "regione non riconosciuta": 1
       },
       "posters": 0,
       "errors": [
@@ -260,7 +264,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
       ]
     },
     {
@@ -308,12 +312,14 @@
       "enriched": 0,
       "name": "Turismo Friuli-Venezia Giulia",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "<urlopen error timed out>"
+      ]
     },
     {
       "detailPages": 0,
