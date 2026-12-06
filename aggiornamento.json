@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-05T05:11:16.386663+00:00",
-  "total": 764,
+  "date": "2026-12-06T05:11:07.373802+00:00",
+  "total": 761,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 1,
     "Basilicata": 0,
-    "Calabria": 2,
-    "Campania": 7,
+    "Calabria": 1,
+    "Campania": 5,
     "Emilia-Romagna": 5,
     "Friuli-Venezia Giulia": 0,
-    "Lazio": 728,
+    "Lazio": 731,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
-    "Molise": 2,
+    "Molise": 1,
     "Piemonte": 4,
     "Puglia": 1,
-    "Sardegna": 2,
+    "Sardegna": 1,
     "Sicilia": 1,
     "Toscana": 3,
     "Trentino-Alto Adige": 0,
-    "Umbria": 1,
+    "Umbria": 0,
     "Valle d’Aosta": 1,
     "Veneto": 5
   },
@@ -30,13 +30,13 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 521,
+      "found": 516,
       "pages": 24,
       "structured": 728,
-      "rejected": 135,
+      "rejected": 149,
       "rejectionReasons": {
         "comune mancante o ambiguo": 125,
-        "evento passato": 10
+        "evento passato": 24
       },
       "posters": 0,
       "errors": []
@@ -45,13 +45,11 @@
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 23,
+      "found": 22,
       "pages": 24,
-      "structured": 26,
-      "rejected": 1,
-      "rejectionReasons": {
-        "evento passato": 1
-      },
+      "structured": 22,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -68,16 +66,14 @@
       "errors": []
     },
     {
-      "detailPages": 6,
-      "enriched": 70,
+      "detailPages": 8,
+      "enriched": 72,
       "name": "Lazio Eventi",
-      "found": 43,
+      "found": 10,
       "pages": 24,
-      "structured": 52,
-      "rejected": 6,
-      "rejectionReasons": {
-        "evento passato": 6
-      },
+      "structured": 16,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -111,19 +107,21 @@
     },
     {
       "detailPages": 0,
-      "enriched": 6,
+      "enriched": 0,
       "name": "Sagr.it",
-      "found": 6,
+      "found": 0,
       "pages": 24,
       "structured": 6,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "rejected": 6,
+      "rejectionReasons": {
+        "evento passato": 6
+      },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 5,
-      "enriched": 27,
+      "detailPages": 4,
+      "enriched": 26,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -161,14 +159,14 @@
     },
     {
       "detailPages": 2,
-      "enriched": 6,
+      "enriched": 7,
       "name": "Sagritaly",
       "found": 5,
       "pages": 24,
-      "structured": 6,
-      "rejected": 1,
+      "structured": 7,
+      "rejected": 2,
       "rejectionReasons": {
-        "regione non riconosciuta": 1
+        "regione non riconosciuta": 2
       },
       "posters": 0,
       "errors": [
@@ -264,7 +262,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
+        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     {
