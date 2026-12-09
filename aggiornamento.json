@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-08T05:13:36.762556+00:00",
-  "total": 702,
+  "date": "2026-12-09T05:37:29.488287+00:00",
+  "total": 622,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
-    "Abruzzo": 1,
+    "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 2,
-    "Campania": 3,
+    "Campania": 2,
     "Emilia-Romagna": 4,
     "Friuli-Venezia Giulia": 1,
-    "Lazio": 673,
+    "Lazio": 603,
     "Liguria": 0,
     "Lombardia": 1,
     "Marche": 0,
     "Molise": 1,
-    "Piemonte": 4,
+    "Piemonte": 2,
     "Puglia": 2,
-    "Sardegna": 0,
+    "Sardegna": 1,
     "Sicilia": 0,
-    "Toscana": 3,
+    "Toscana": 1,
     "Trentino-Alto Adige": 0,
     "Umbria": 0,
-    "Valle d’Aosta": 1,
-    "Veneto": 6
+    "Valle d’Aosta": 0,
+    "Veneto": 2
   },
   "sources": [
     {
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 463,
+      "found": 413,
       "pages": 24,
       "structured": 725,
-      "rejected": 199,
+      "rejected": 263,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 129,
-        "evento passato": 70
+        "evento passato": 134,
+        "comune mancante o ambiguo": 129
       },
       "posters": 0,
       "errors": [
@@ -47,13 +47,11 @@
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 23,
+      "found": 22,
       "pages": 24,
-      "structured": 25,
-      "rejected": 2,
-      "rejectionReasons": {
-        "evento passato": 2
-      },
+      "structured": 22,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -70,14 +68,16 @@
       "errors": []
     },
     {
-      "detailPages": 10,
-      "enriched": 76,
+      "detailPages": 9,
+      "enriched": 73,
       "name": "Lazio Eventi",
-      "found": 8,
+      "found": 17,
       "pages": 24,
-      "structured": 16,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 28,
+      "rejected": 11,
+      "rejectionReasons": {
+        "evento passato": 11
+      },
       "posters": 0,
       "errors": []
     },
@@ -92,7 +92,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -110,8 +110,8 @@
       ]
     },
     {
-      "detailPages": 0,
-      "enriched": 6,
+      "detailPages": 1,
+      "enriched": 7,
       "name": "Sagr.it",
       "found": 6,
       "pages": 24,
@@ -123,14 +123,14 @@
     },
     {
       "detailPages": 0,
-      "enriched": 21,
+      "enriched": 7,
       "name": "Sagre Autentiche",
-      "found": 21,
+      "found": 7,
       "pages": 24,
       "structured": 22,
-      "rejected": 1,
+      "rejected": 15,
       "rejectionReasons": {
-        "evento passato": 1
+        "evento passato": 15
       },
       "posters": 0,
       "errors": []
@@ -162,16 +162,16 @@
       ]
     },
     {
-      "detailPages": 2,
-      "enriched": 4,
+      "detailPages": 0,
+      "enriched": 5,
       "name": "Sagritaly",
-      "found": 3,
+      "found": 5,
       "pages": 24,
-      "structured": 7,
-      "rejected": 4,
+      "structured": 8,
+      "rejected": 3,
       "rejectionReasons": {
         "regione non riconosciuta": 2,
-        "evento passato": 2
+        "evento passato": 1
       },
       "posters": 0,
       "errors": [
