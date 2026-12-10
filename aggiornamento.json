@@ -1,47 +1,45 @@
 {
-  "date": "2026-12-09T05:37:29.488287+00:00",
-  "total": 622,
+  "date": "2026-12-10T05:54:10.447681+00:00",
+  "total": 655,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 0,
-    "Basilicata": 0,
+    "Basilicata": 1,
     "Calabria": 2,
-    "Campania": 2,
+    "Campania": 3,
     "Emilia-Romagna": 4,
     "Friuli-Venezia Giulia": 1,
-    "Lazio": 603,
+    "Lazio": 623,
     "Liguria": 0,
-    "Lombardia": 1,
+    "Lombardia": 3,
     "Marche": 0,
-    "Molise": 1,
-    "Piemonte": 2,
+    "Molise": 2,
+    "Piemonte": 5,
     "Puglia": 2,
-    "Sardegna": 1,
-    "Sicilia": 0,
+    "Sardegna": 2,
+    "Sicilia": 3,
     "Toscana": 1,
     "Trentino-Alto Adige": 0,
     "Umbria": 0,
     "Valle d’Aosta": 0,
-    "Veneto": 2
+    "Veneto": 3
   },
   "sources": [
     {
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 413,
+      "found": 381,
       "pages": 24,
-      "structured": 725,
-      "rejected": 263,
+      "structured": 701,
+      "rejected": 257,
       "rejectionReasons": {
-        "evento passato": 134,
-        "comune mancante o ambiguo": 129
+        "comune mancante o ambiguo": 133,
+        "evento passato": 124
       },
       "posters": 0,
-      "errors": [
-        "HTTP Error 504: Gateway Time-out"
-      ]
+      "errors": []
     },
     {
       "detailPages": 24,
@@ -68,16 +66,14 @@
       "errors": []
     },
     {
-      "detailPages": 9,
-      "enriched": 73,
+      "detailPages": 10,
+      "enriched": 80,
       "name": "Lazio Eventi",
-      "found": 17,
+      "found": 20,
       "pages": 24,
-      "structured": 28,
-      "rejected": 11,
-      "rejectionReasons": {
-        "evento passato": 11
-      },
+      "structured": 27,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -92,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -123,15 +119,13 @@
     },
     {
       "detailPages": 0,
-      "enriched": 7,
+      "enriched": 20,
       "name": "Sagre Autentiche",
-      "found": 7,
+      "found": 20,
       "pages": 24,
-      "structured": 22,
-      "rejected": 15,
-      "rejectionReasons": {
-        "evento passato": 15
-      },
+      "structured": 20,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -162,17 +156,14 @@
       ]
     },
     {
-      "detailPages": 0,
-      "enriched": 5,
+      "detailPages": 2,
+      "enriched": 7,
       "name": "Sagritaly",
-      "found": 5,
+      "found": 6,
       "pages": 24,
-      "structured": 8,
-      "rejected": 3,
-      "rejectionReasons": {
-        "regione non riconosciuta": 2,
-        "evento passato": 1
-      },
+      "structured": 6,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
@@ -401,14 +392,12 @@
       "enriched": 0,
       "name": "Turismo Sardegna",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": [
-        "The read operation timed out"
-      ]
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -440,10 +429,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 6,
-      "rejected": 6,
+      "structured": 7,
+      "rejected": 7,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 6
+        "comune mancante o ambiguo": 7
       },
       "posters": 0,
       "errors": []
