@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10T05:54:10.447681+00:00",
-  "total": 655,
+  "date": "2026-12-11T05:45:24.677471+00:00",
+  "total": 680,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -9,17 +9,17 @@
     "Calabria": 2,
     "Campania": 3,
     "Emilia-Romagna": 4,
-    "Friuli-Venezia Giulia": 1,
-    "Lazio": 623,
+    "Friuli-Venezia Giulia": 2,
+    "Lazio": 645,
     "Liguria": 0,
     "Lombardia": 3,
     "Marche": 0,
     "Molise": 2,
-    "Piemonte": 5,
+    "Piemonte": 6,
     "Puglia": 2,
     "Sardegna": 2,
     "Sicilia": 3,
-    "Toscana": 1,
+    "Toscana": 2,
     "Trentino-Alto Adige": 0,
     "Umbria": 0,
     "Valle d’Aosta": 0,
@@ -30,16 +30,18 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 381,
+      "found": 391,
       "pages": 24,
-      "structured": 701,
-      "rejected": 257,
+      "structured": 716,
+      "rejected": 260,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 133,
-        "evento passato": 124
+        "comune mancante o ambiguo": 135,
+        "evento passato": 125
       },
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 504: Gateway Time-out"
+      ]
     },
     {
       "detailPages": 24,
@@ -66,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 10,
-      "enriched": 80,
+      "detailPages": 11,
+      "enriched": 81,
       "name": "Lazio Eventi",
-      "found": 20,
+      "found": 17,
       "pages": 24,
-      "structured": 27,
+      "structured": 24,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +90,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -106,8 +108,8 @@
       ]
     },
     {
-      "detailPages": 1,
-      "enriched": 7,
+      "detailPages": 0,
+      "enriched": 6,
       "name": "Sagr.it",
       "found": 6,
       "pages": 24,
@@ -119,11 +121,11 @@
     },
     {
       "detailPages": 0,
-      "enriched": 20,
+      "enriched": 21,
       "name": "Sagre Autentiche",
-      "found": 20,
+      "found": 21,
       "pages": 24,
-      "structured": 20,
+      "structured": 21,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -156,14 +158,16 @@
       ]
     },
     {
-      "detailPages": 2,
-      "enriched": 7,
+      "detailPages": 3,
+      "enriched": 8,
       "name": "Sagritaly",
       "found": 6,
       "pages": 24,
-      "structured": 6,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 7,
+      "rejected": 1,
+      "rejectionReasons": {
+        "regione non riconosciuta": 1
+      },
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
@@ -429,10 +433,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 7,
-      "rejected": 7,
+      "structured": 6,
+      "rejected": 6,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 7
+        "comune mancante o ambiguo": 6
       },
       "posters": 0,
       "errors": []
