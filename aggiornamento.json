@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11T05:45:24.677471+00:00",
-  "total": 680,
+  "date": "2026-12-12T05:29:13.876524+00:00",
+  "total": 718,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 3,
     "Emilia-Romagna": 4,
     "Friuli-Venezia Giulia": 2,
-    "Lazio": 645,
+    "Lazio": 683,
     "Liguria": 0,
     "Lombardia": 3,
     "Marche": 0,
@@ -30,28 +30,28 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 391,
+      "found": 418,
       "pages": 24,
-      "structured": 716,
-      "rejected": 260,
+      "structured": 754,
+      "rejected": 263,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 135,
-        "evento passato": 125
+        "comune mancante o ambiguo": 137,
+        "evento passato": 126
       },
       "posters": 0,
-      "errors": [
-        "HTTP Error 504: Gateway Time-out"
-      ]
+      "errors": []
     },
     {
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 22,
+      "found": 23,
       "pages": 24,
-      "structured": 22,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 27,
+      "rejected": 2,
+      "rejectionReasons": {
+        "evento passato": 2
+      },
       "posters": 0,
       "errors": []
     },
@@ -68,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 11,
-      "enriched": 81,
+      "detailPages": 13,
+      "enriched": 87,
       "name": "Lazio Eventi",
-      "found": 17,
+      "found": 18,
       "pages": 24,
-      "structured": 24,
+      "structured": 25,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -90,7 +90,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -121,11 +121,11 @@
     },
     {
       "detailPages": 0,
-      "enriched": 21,
+      "enriched": 22,
       "name": "Sagre Autentiche",
-      "found": 21,
+      "found": 22,
       "pages": 24,
-      "structured": 21,
+      "structured": 22,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -348,12 +348,14 @@
       "enriched": 0,
       "name": "Turismo Marche",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "<urlopen error [Errno 111] Connection refused>"
+      ]
     },
     {
       "detailPages": 0,
@@ -433,10 +435,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 6,
-      "rejected": 6,
+      "structured": 4,
+      "rejected": 4,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 6
+        "comune mancante o ambiguo": 4
       },
       "posters": 0,
       "errors": []
