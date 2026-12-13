@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-12T05:29:13.876524+00:00",
-  "total": 718,
+  "date": "2026-12-13T06:11:39.867079+00:00",
+  "total": 708,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 0,
     "Basilicata": 1,
-    "Calabria": 2,
+    "Calabria": 1,
     "Campania": 3,
-    "Emilia-Romagna": 4,
+    "Emilia-Romagna": 3,
     "Friuli-Venezia Giulia": 2,
-    "Lazio": 683,
+    "Lazio": 681,
     "Liguria": 0,
-    "Lombardia": 3,
+    "Lombardia": 2,
     "Marche": 0,
-    "Molise": 2,
-    "Piemonte": 6,
-    "Puglia": 2,
-    "Sardegna": 2,
+    "Molise": 1,
+    "Piemonte": 5,
+    "Puglia": 0,
+    "Sardegna": 1,
     "Sicilia": 3,
     "Toscana": 2,
     "Trentino-Alto Adige": 0,
@@ -30,28 +30,28 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 418,
+      "found": 407,
       "pages": 24,
       "structured": 754,
-      "rejected": 263,
+      "rejected": 288,
       "rejectionReasons": {
         "comune mancante o ambiguo": 137,
-        "evento passato": 126
+        "evento passato": 151
       },
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 504: Gateway Time-out"
+      ]
     },
     {
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 23,
+      "found": 22,
       "pages": 24,
-      "structured": 27,
-      "rejected": 2,
-      "rejectionReasons": {
-        "evento passato": 2
-      },
+      "structured": 22,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -68,14 +68,16 @@
       "errors": []
     },
     {
-      "detailPages": 13,
-      "enriched": 87,
+      "detailPages": 12,
+      "enriched": 97,
       "name": "Lazio Eventi",
-      "found": 18,
+      "found": 41,
       "pages": 24,
-      "structured": 25,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 51,
+      "rejected": 10,
+      "rejectionReasons": {
+        "evento passato": 10
+      },
       "posters": 0,
       "errors": []
     },
@@ -109,25 +111,29 @@
     },
     {
       "detailPages": 0,
-      "enriched": 6,
+      "enriched": 0,
       "name": "Sagr.it",
-      "found": 6,
+      "found": 0,
       "pages": 24,
       "structured": 6,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "rejected": 6,
+      "rejectionReasons": {
+        "evento passato": 6
+      },
       "posters": 0,
       "errors": []
     },
     {
       "detailPages": 0,
-      "enriched": 22,
+      "enriched": 20,
       "name": "Sagre Autentiche",
-      "found": 22,
+      "found": 20,
       "pages": 24,
       "structured": 22,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "rejected": 2,
+      "rejectionReasons": {
+        "evento passato": 2
+      },
       "posters": 0,
       "errors": []
     },
@@ -158,16 +164,14 @@
       ]
     },
     {
-      "detailPages": 3,
-      "enriched": 8,
+      "detailPages": 2,
+      "enriched": 7,
       "name": "Sagritaly",
       "found": 6,
       "pages": 24,
-      "structured": 7,
-      "rejected": 1,
-      "rejectionReasons": {
-        "regione non riconosciuta": 1
-      },
+      "structured": 6,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
