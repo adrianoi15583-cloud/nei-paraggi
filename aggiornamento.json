@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-15T05:50:53.142431+00:00",
-  "total": 642,
+  "date": "2026-12-16T04:52:58.878937+00:00",
+  "total": 712,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 0,
     "Basilicata": 2,
     "Calabria": 2,
-    "Campania": 4,
+    "Campania": 6,
     "Emilia-Romagna": 1,
     "Friuli-Venezia Giulia": 2,
-    "Lazio": 616,
+    "Lazio": 680,
     "Liguria": 0,
-    "Lombardia": 3,
+    "Lombardia": 4,
     "Marche": 1,
     "Molise": 1,
     "Piemonte": 2,
@@ -21,22 +21,22 @@
     "Sicilia": 3,
     "Toscana": 1,
     "Trentino-Alto Adige": 1,
-    "Umbria": 0,
+    "Umbria": 1,
     "Valle d’Aosta": 0,
-    "Veneto": 1
+    "Veneto": 3
   },
   "sources": [
     {
       "detailPages": 24,
       "enriched": 7,
       "name": "Visit Lazio",
-      "found": 329,
+      "found": 353,
       "pages": 24,
-      "structured": 810,
-      "rejected": 410,
+      "structured": 822,
+      "rejected": 397,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 193,
-        "evento passato": 217
+        "comune mancante o ambiguo": 179,
+        "evento passato": 218
       },
       "posters": 0,
       "errors": []
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 17,
-      "enriched": 123,
+      "detailPages": 18,
+      "enriched": 124,
       "name": "Lazio Eventi",
-      "found": 37,
+      "found": 32,
       "pages": 24,
-      "structured": 42,
+      "structured": 32,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -119,15 +119,13 @@
     },
     {
       "detailPages": 0,
-      "enriched": 11,
+      "enriched": 16,
       "name": "Sagre Autentiche",
-      "found": 10,
+      "found": 15,
       "pages": 24,
-      "structured": 14,
-      "rejected": 4,
-      "rejectionReasons": {
-        "evento passato": 4
-      },
+      "structured": 15,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -158,14 +156,16 @@
       ]
     },
     {
-      "detailPages": 4,
-      "enriched": 9,
+      "detailPages": 5,
+      "enriched": 7,
       "name": "Sagritaly",
       "found": 5,
       "pages": 24,
-      "structured": 5,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 6,
+      "rejected": 1,
+      "rejectionReasons": {
+        "regione non riconosciuta": 1
+      },
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
