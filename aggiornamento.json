@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16T04:52:58.878937+00:00",
-  "total": 712,
+  "date": "2026-12-17T04:52:38.231950+00:00",
+  "total": 834,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 6,
     "Emilia-Romagna": 1,
     "Friuli-Venezia Giulia": 2,
-    "Lazio": 680,
+    "Lazio": 802,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 1,
@@ -30,16 +30,18 @@
       "detailPages": 24,
       "enriched": 7,
       "name": "Visit Lazio",
-      "found": 353,
+      "found": 364,
       "pages": 24,
-      "structured": 822,
-      "rejected": 397,
+      "structured": 807,
+      "rejected": 356,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 179,
-        "evento passato": 218
+        "comune mancante o ambiguo": 143,
+        "evento passato": 213
       },
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 504: Gateway Time-out"
+      ]
     },
     {
       "detailPages": 24,
@@ -66,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 18,
-      "enriched": 124,
+      "detailPages": 16,
+      "enriched": 121,
       "name": "Lazio Eventi",
-      "found": 32,
+      "found": 33,
       "pages": 24,
-      "structured": 32,
+      "structured": 33,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -156,12 +158,12 @@
       ]
     },
     {
-      "detailPages": 5,
-      "enriched": 7,
+      "detailPages": 6,
+      "enriched": 9,
       "name": "Sagritaly",
-      "found": 5,
+      "found": 4,
       "pages": 24,
-      "structured": 6,
+      "structured": 5,
       "rejected": 1,
       "rejectionReasons": {
         "regione non riconosciuta": 1
@@ -228,7 +230,7 @@
       "enriched": 0,
       "name": "UNPLI",
       "found": 0,
-      "pages": 6,
+      "pages": 5,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
