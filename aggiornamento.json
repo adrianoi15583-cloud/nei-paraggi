@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-17T04:52:38.231950+00:00",
-  "total": 834,
+  "date": "2026-12-18T04:56:45.704867+00:00",
+  "total": 856,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
-    "Abruzzo": 0,
-    "Basilicata": 2,
+    "Abruzzo": 2,
+    "Basilicata": 3,
     "Calabria": 2,
-    "Campania": 6,
+    "Campania": 7,
     "Emilia-Romagna": 1,
-    "Friuli-Venezia Giulia": 2,
-    "Lazio": 802,
+    "Friuli-Venezia Giulia": 3,
+    "Lazio": 818,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 1,
     "Molise": 1,
-    "Piemonte": 2,
-    "Puglia": 1,
-    "Sardegna": 1,
+    "Piemonte": 1,
+    "Puglia": 2,
+    "Sardegna": 2,
     "Sicilia": 3,
     "Toscana": 1,
     "Trentino-Alto Adige": 1,
@@ -32,11 +32,11 @@
       "name": "Visit Lazio",
       "found": 364,
       "pages": 24,
-      "structured": 807,
-      "rejected": 356,
+      "structured": 808,
+      "rejected": 357,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 143,
-        "evento passato": 213
+        "comune mancante o ambiguo": 142,
+        "evento passato": 215
       },
       "posters": 0,
       "errors": [
@@ -68,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 16,
-      "enriched": 121,
+      "detailPages": 19,
+      "enriched": 129,
       "name": "Lazio Eventi",
-      "found": 33,
+      "found": 22,
       "pages": 24,
-      "structured": 33,
+      "structured": 22,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -121,13 +121,15 @@
     },
     {
       "detailPages": 0,
-      "enriched": 16,
+      "enriched": 22,
       "name": "Sagre Autentiche",
-      "found": 15,
+      "found": 21,
       "pages": 24,
-      "structured": 15,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 22,
+      "rejected": 1,
+      "rejectionReasons": {
+        "evento passato": 1
+      },
       "posters": 0,
       "errors": []
     },
@@ -158,12 +160,12 @@
       ]
     },
     {
-      "detailPages": 6,
-      "enriched": 9,
+      "detailPages": 5,
+      "enriched": 7,
       "name": "Sagritaly",
-      "found": 4,
+      "found": 5,
       "pages": 24,
-      "structured": 5,
+      "structured": 6,
       "rejected": 1,
       "rejectionReasons": {
         "regione non riconosciuta": 1
@@ -435,10 +437,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 6,
-      "rejected": 6,
+      "structured": 7,
+      "rejected": 7,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 6
+        "comune mancante o ambiguo": 7
       },
       "posters": 0,
       "errors": []
@@ -472,7 +474,7 @@
       "enriched": 0,
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
