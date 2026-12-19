@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18T04:56:45.704867+00:00",
-  "total": 856,
+  "date": "2026-12-19T04:48:02.781439+00:00",
+  "total": 866,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 7,
     "Emilia-Romagna": 1,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 818,
+    "Lazio": 827,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 1,
@@ -23,25 +23,23 @@
     "Trentino-Alto Adige": 1,
     "Umbria": 1,
     "Valle d’Aosta": 0,
-    "Veneto": 3
+    "Veneto": 4
   },
   "sources": [
     {
       "detailPages": 24,
       "enriched": 7,
       "name": "Visit Lazio",
-      "found": 364,
+      "found": 220,
       "pages": 24,
-      "structured": 808,
-      "rejected": 357,
+      "structured": 664,
+      "rejected": 356,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 142,
-        "evento passato": 215
+        "comune mancante o ambiguo": 120,
+        "evento passato": 236
       },
       "posters": 0,
-      "errors": [
-        "HTTP Error 504: Gateway Time-out"
-      ]
+      "errors": []
     },
     {
       "detailPages": 24,
@@ -49,9 +47,11 @@
       "name": "DiZona",
       "found": 22,
       "pages": 24,
-      "structured": 22,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 27,
+      "rejected": 3,
+      "rejectionReasons": {
+        "evento passato": 3
+      },
       "posters": 0,
       "errors": []
     },
@@ -68,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 19,
-      "enriched": 129,
+      "detailPages": 21,
+      "enriched": 131,
       "name": "Lazio Eventi",
-      "found": 22,
+      "found": 25,
       "pages": 24,
-      "structured": 22,
+      "structured": 25,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -121,15 +121,13 @@
     },
     {
       "detailPages": 0,
-      "enriched": 22,
+      "enriched": 23,
       "name": "Sagre Autentiche",
-      "found": 21,
+      "found": 22,
       "pages": 24,
       "structured": 22,
-      "rejected": 1,
-      "rejectionReasons": {
-        "evento passato": 1
-      },
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -437,10 +435,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 7,
-      "rejected": 7,
+      "structured": 6,
+      "rejected": 6,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 7
+        "comune mancante o ambiguo": 6
       },
       "posters": 0,
       "errors": []
