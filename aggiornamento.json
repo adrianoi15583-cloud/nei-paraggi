@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21T05:10:49.287586+00:00",
-  "total": 711,
+  "date": "2026-12-22T04:58:27.681967+00:00",
+  "total": 714,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -8,7 +8,7 @@
     "Basilicata": 4,
     "Calabria": 2,
     "Campania": 7,
-    "Emilia-Romagna": 1,
+    "Emilia-Romagna": 2,
     "Friuli-Venezia Giulia": 3,
     "Lazio": 676,
     "Liguria": 0,
@@ -16,8 +16,8 @@
     "Marche": 0,
     "Molise": 2,
     "Piemonte": 1,
-    "Puglia": 1,
-    "Sardegna": 1,
+    "Puglia": 2,
+    "Sardegna": 2,
     "Sicilia": 2,
     "Toscana": 1,
     "Trentino-Alto Adige": 0,
@@ -30,13 +30,13 @@
       "detailPages": 24,
       "enriched": 4,
       "name": "Visit Lazio",
-      "found": 275,
+      "found": 269,
       "pages": 24,
-      "structured": 783,
-      "rejected": 456,
+      "structured": 784,
+      "rejected": 449,
       "rejectionReasons": {
-        "evento passato": 320,
-        "comune mancante o ambiguo": 136
+        "comune mancante o ambiguo": 136,
+        "evento passato": 313
       },
       "posters": 0,
       "errors": []
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 19,
-      "enriched": 110,
+      "detailPages": 18,
+      "enriched": 111,
       "name": "Lazio Eventi",
-      "found": 22,
+      "found": 26,
       "pages": 24,
-      "structured": 22,
+      "structured": 26,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -119,15 +119,13 @@
     },
     {
       "detailPages": 0,
-      "enriched": 22,
+      "enriched": 24,
       "name": "Sagre Autentiche",
-      "found": 21,
+      "found": 22,
       "pages": 24,
       "structured": 22,
-      "rejected": 1,
-      "rejectionReasons": {
-        "evento passato": 1
-      },
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": []
     },
@@ -158,16 +156,14 @@
       ]
     },
     {
-      "detailPages": 5,
+      "detailPages": 9,
       "enriched": 9,
       "name": "Sagritaly",
-      "found": 4,
+      "found": 3,
       "pages": 24,
-      "structured": 5,
-      "rejected": 1,
-      "rejectionReasons": {
-        "evento passato": 1
-      },
+      "structured": 3,
+      "rejected": 0,
+      "rejectionReasons": {},
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
@@ -472,7 +468,7 @@
       "enriched": 0,
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
