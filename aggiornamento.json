@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22T04:58:27.681967+00:00",
-  "total": 714,
+  "date": "2026-12-23T04:59:30.556856+00:00",
+  "total": 783,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,9 +10,9 @@
     "Campania": 7,
     "Emilia-Romagna": 2,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 676,
+    "Lazio": 743,
     "Liguria": 0,
-    "Lombardia": 2,
+    "Lombardia": 3,
     "Marche": 0,
     "Molise": 2,
     "Piemonte": 1,
@@ -23,27 +23,27 @@
     "Trentino-Alto Adige": 0,
     "Umbria": 1,
     "Valle d’Aosta": 0,
-    "Veneto": 5
+    "Veneto": 6
   },
   "sources": [
     {
       "detailPages": 24,
       "enriched": 4,
       "name": "Visit Lazio",
-      "found": 269,
+      "found": 266,
       "pages": 24,
-      "structured": 784,
-      "rejected": 449,
+      "structured": 844,
+      "rejected": 491,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 136,
-        "evento passato": 313
+        "evento passato": 383,
+        "comune mancante o ambiguo": 108
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 22,
-      "enriched": 44,
+      "detailPages": 24,
+      "enriched": 46,
       "name": "DiZona",
       "found": 22,
       "pages": 24,
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 18,
-      "enriched": 111,
+      "detailPages": 22,
+      "enriched": 113,
       "name": "Lazio Eventi",
-      "found": 26,
+      "found": 15,
       "pages": 24,
-      "structured": 26,
+      "structured": 15,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "detailPages": 0,
-      "enriched": 24,
+      "enriched": 26,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -156,12 +156,12 @@
       ]
     },
     {
-      "detailPages": 9,
-      "enriched": 9,
+      "detailPages": 7,
+      "enriched": 12,
       "name": "Sagritaly",
-      "found": 3,
+      "found": 5,
       "pages": 24,
-      "structured": 3,
+      "structured": 5,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
