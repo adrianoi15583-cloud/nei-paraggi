@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24T11:31:08.059737+00:00",
-  "total": 791,
+  "date": "2026-12-25T11:32:27.897222+00:00",
+  "total": 780,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,15 +10,15 @@
     "Campania": 7,
     "Emilia-Romagna": 2,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 748,
+    "Lazio": 736,
     "Liguria": 0,
-    "Lombardia": 3,
+    "Lombardia": 4,
     "Marche": 0,
-    "Molise": 3,
+    "Molise": 2,
     "Piemonte": 2,
     "Puglia": 2,
     "Sardegna": 2,
-    "Sicilia": 2,
+    "Sicilia": 3,
     "Toscana": 1,
     "Trentino-Alto Adige": 0,
     "Umbria": 1,
@@ -28,26 +28,26 @@
   "sources": [
     {
       "detailPages": 24,
-      "enriched": 4,
+      "enriched": 0,
       "name": "Visit Lazio",
-      "found": 232,
+      "found": 222,
       "pages": 24,
       "structured": 829,
-      "rejected": 505,
+      "rejected": 522,
       "rejectionReasons": {
         "comune mancante o ambiguo": 119,
-        "evento passato": 386
+        "evento passato": 403
       },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 20,
-      "enriched": 42,
+      "detailPages": 24,
+      "enriched": 24,
       "name": "DiZona",
-      "found": 22,
-      "pages": 24,
-      "structured": 22,
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 19,
-      "enriched": 111,
+      "detailPages": 20,
+      "enriched": 107,
       "name": "Lazio Eventi",
-      "found": 31,
+      "found": 27,
       "pages": 24,
-      "structured": 31,
+      "structured": 27,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +88,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -118,8 +118,8 @@
       "errors": []
     },
     {
-      "detailPages": 1,
-      "enriched": 26,
+      "detailPages": 2,
+      "enriched": 27,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -136,7 +136,7 @@
       "enriched": 0,
       "name": "Sagriamo",
       "found": 0,
-      "pages": 6,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -158,18 +158,16 @@
       ]
     },
     {
-      "detailPages": 9,
-      "enriched": 10,
+      "detailPages": 6,
+      "enriched": 13,
       "name": "Sagritaly",
-      "found": 4,
+      "found": 7,
       "pages": 24,
-      "structured": 4,
+      "structured": 7,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": [
-        "<urlopen error timed out>"
-      ]
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -202,7 +200,7 @@
       "enriched": 0,
       "name": "Tutto Festa",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -433,10 +431,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 5,
-      "rejected": 5,
+      "structured": 6,
+      "rejected": 6,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 5
+        "comune mancante o ambiguo": 6
       },
       "posters": 0,
       "errors": []
@@ -482,12 +480,14 @@
       "enriched": 0,
       "name": "Turismo Veneto",
       "found": 0,
-      "pages": 10,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "<urlopen error timed out>"
+      ]
     }
   ]
 }
