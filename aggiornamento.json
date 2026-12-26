@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25T11:32:27.897222+00:00",
-  "total": 780,
+  "date": "2026-12-26T11:04:15.635500+00:00",
+  "total": 799,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,7 +10,7 @@
     "Campania": 7,
     "Emilia-Romagna": 2,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 736,
+    "Lazio": 755,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 0,
@@ -30,24 +30,24 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 222,
+      "found": 221,
       "pages": 24,
       "structured": 829,
-      "rejected": 522,
+      "rejected": 524,
       "rejectionReasons": {
         "comune mancante o ambiguo": 119,
-        "evento passato": 403
+        "evento passato": 405
       },
       "posters": 0,
       "errors": []
     },
     {
       "detailPages": 24,
-      "enriched": 24,
+      "enriched": 46,
       "name": "DiZona",
-      "found": 0,
-      "pages": 1,
-      "structured": 0,
+      "found": 22,
+      "pages": 24,
+      "structured": 22,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -66,12 +66,12 @@
       "errors": []
     },
     {
-      "detailPages": 20,
-      "enriched": 107,
+      "detailPages": 21,
+      "enriched": 110,
       "name": "Lazio Eventi",
-      "found": 27,
+      "found": 25,
       "pages": 24,
-      "structured": 27,
+      "structured": 25,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -96,14 +96,12 @@
       "enriched": 0,
       "name": "Virgilio Roma",
       "found": 0,
-      "pages": 1,
+      "pages": 24,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -141,7 +139,9 @@
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "detailPages": 0,
@@ -158,16 +158,18 @@
       ]
     },
     {
-      "detailPages": 6,
-      "enriched": 13,
+      "detailPages": 13,
+      "enriched": 0,
       "name": "Sagritaly",
-      "found": 7,
-      "pages": 24,
-      "structured": 7,
+      "found": 0,
+      "pages": 1,
+      "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "<urlopen error timed out>"
+      ]
     },
     {
       "detailPages": 0,
@@ -200,7 +202,7 @@
       "enriched": 0,
       "name": "Tutto Festa",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
@@ -370,12 +372,14 @@
       "enriched": 0,
       "name": "Turismo Piemonte",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
     },
     {
       "detailPages": 0,
@@ -431,10 +435,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 6,
-      "rejected": 6,
+      "structured": 7,
+      "rejected": 7,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 6
+        "comune mancante o ambiguo": 7
       },
       "posters": 0,
       "errors": []
@@ -480,14 +484,12 @@
       "enriched": 0,
       "name": "Turismo Veneto",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": [
-        "<urlopen error timed out>"
-      ]
+      "errors": []
     }
   ]
 }
