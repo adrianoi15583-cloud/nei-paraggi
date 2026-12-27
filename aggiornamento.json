@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26T11:04:15.635500+00:00",
-  "total": 799,
+  "date": "2026-12-27T11:15:47.591837+00:00",
+  "total": 758,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 3,
     "Basilicata": 4,
-    "Calabria": 2,
+    "Calabria": 1,
     "Campania": 7,
     "Emilia-Romagna": 2,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 755,
+    "Lazio": 715,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 0,
@@ -20,23 +20,23 @@
     "Sardegna": 2,
     "Sicilia": 3,
     "Toscana": 1,
-    "Trentino-Alto Adige": 0,
+    "Trentino-Alto Adige": 1,
     "Umbria": 1,
     "Valle d’Aosta": 0,
-    "Veneto": 6
+    "Veneto": 5
   },
   "sources": [
     {
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 221,
+      "found": 185,
       "pages": 24,
       "structured": 829,
-      "rejected": 524,
+      "rejected": 584,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 119,
-        "evento passato": 405
+        "evento passato": 465,
+        "comune mancante o ambiguo": 119
       },
       "posters": 0,
       "errors": []
@@ -45,9 +45,9 @@
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 22,
+      "found": 28,
       "pages": 24,
-      "structured": 22,
+      "structured": 28,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -67,13 +67,15 @@
     },
     {
       "detailPages": 21,
-      "enriched": 110,
+      "enriched": 97,
       "name": "Lazio Eventi",
-      "found": 25,
+      "found": 16,
       "pages": 24,
       "structured": 25,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "rejected": 9,
+      "rejectionReasons": {
+        "evento passato": 9
+      },
       "posters": 0,
       "errors": []
     },
@@ -88,7 +90,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -96,28 +98,32 @@
       "enriched": 0,
       "name": "Virgilio Roma",
       "found": 0,
-      "pages": 24,
+      "pages": 1,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "detailPages": 0,
-      "enriched": 7,
+      "enriched": 5,
       "name": "Sagr.it",
-      "found": 6,
+      "found": 4,
       "pages": 24,
       "structured": 6,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "rejected": 2,
+      "rejectionReasons": {
+        "evento passato": 2
+      },
       "posters": 0,
       "errors": []
     },
     {
-      "detailPages": 2,
-      "enriched": 27,
+      "detailPages": 3,
+      "enriched": 28,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -134,14 +140,12 @@
       "enriched": 0,
       "name": "Sagriamo",
       "found": 0,
-      "pages": 1,
+      "pages": 6,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -158,12 +162,12 @@
       ]
     },
     {
-      "detailPages": 13,
-      "enriched": 0,
+      "detailPages": 9,
+      "enriched": 10,
       "name": "Sagritaly",
-      "found": 0,
-      "pages": 1,
-      "structured": 0,
+      "found": 4,
+      "pages": 24,
+      "structured": 4,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -435,10 +439,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 7,
-      "rejected": 7,
+      "structured": 4,
+      "rejected": 4,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 7
+        "comune mancante o ambiguo": 4
       },
       "posters": 0,
       "errors": []
@@ -472,7 +476,7 @@
       "enriched": 0,
       "name": "Turismo Valle d’Aosta",
       "found": 0,
-      "pages": 1,
+      "pages": 10,
       "structured": 0,
       "rejected": 0,
       "rejectionReasons": {},
