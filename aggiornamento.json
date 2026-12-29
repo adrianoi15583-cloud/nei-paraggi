@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-28T13:06:41.876531+00:00",
-  "total": 650,
+  "date": "2026-12-29T12:21:46.407228+00:00",
+  "total": 653,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 3,
     "Basilicata": 3,
-    "Calabria": 2,
+    "Calabria": 1,
     "Campania": 6,
     "Emilia-Romagna": 3,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 609,
+    "Lazio": 613,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 0,
@@ -30,7 +30,7 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 110,
+      "found": 114,
       "pages": 24,
       "structured": 802,
       "rejected": 642,
@@ -45,11 +45,13 @@
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 32,
+      "found": 30,
       "pages": 24,
-      "structured": 32,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 33,
+      "rejected": 1,
+      "rejectionReasons": {
+        "evento passato": 1
+      },
       "posters": 0,
       "errors": []
     },
@@ -66,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 22,
-      "enriched": 102,
+      "detailPages": 21,
+      "enriched": 100,
       "name": "Lazio Eventi",
-      "found": 27,
+      "found": 26,
       "pages": 24,
-      "structured": 27,
+      "structured": 26,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -88,7 +90,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "Crawl-delay troppo elevato per questo aggiornamento"
+        "<urlopen error [Errno 101] Network is unreachable>"
       ]
     },
     {
@@ -158,12 +160,12 @@
       ]
     },
     {
-      "detailPages": 9,
-      "enriched": 9,
+      "detailPages": 7,
+      "enriched": 8,
       "name": "Sagritaly",
-      "found": 3,
+      "found": 4,
       "pages": 24,
-      "structured": 3,
+      "structured": 4,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -403,7 +405,9 @@
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 502: Bad Gateway"
+      ]
     },
     {
       "detailPages": 0,
@@ -435,10 +439,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 6,
-      "rejected": 6,
+      "structured": 5,
+      "rejected": 5,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 6
+        "comune mancante o ambiguo": 5
       },
       "posters": 0,
       "errors": []
