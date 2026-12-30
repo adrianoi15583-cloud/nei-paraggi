@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-29T12:21:46.407228+00:00",
-  "total": 653,
+  "date": "2026-12-30T11:52:42.059568+00:00",
+  "total": 644,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
     "Abruzzo": 3,
     "Basilicata": 3,
     "Calabria": 1,
-    "Campania": 6,
+    "Campania": 5,
     "Emilia-Romagna": 3,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 613,
+    "Lazio": 605,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 0,
@@ -30,13 +30,13 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 114,
+      "found": 111,
       "pages": 24,
       "structured": 802,
-      "rejected": 642,
+      "rejected": 647,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 117,
-        "evento passato": 525
+        "comune mancante o ambiguo": 116,
+        "evento passato": 531
       },
       "posters": 0,
       "errors": []
@@ -68,12 +68,12 @@
       "errors": []
     },
     {
-      "detailPages": 21,
-      "enriched": 100,
+      "detailPages": 20,
+      "enriched": 94,
       "name": "Lazio Eventi",
-      "found": 26,
+      "found": 24,
       "pages": 24,
-      "structured": 26,
+      "structured": 24,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -90,7 +90,7 @@
       "rejectionReasons": {},
       "posters": 0,
       "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
+        "Crawl-delay troppo elevato per questo aggiornamento"
       ]
     },
     {
@@ -120,8 +120,8 @@
       "errors": []
     },
     {
-      "detailPages": 2,
-      "enriched": 27,
+      "detailPages": 1,
+      "enriched": 26,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -405,9 +405,7 @@
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
-      "errors": [
-        "HTTP Error 502: Bad Gateway"
-      ]
+      "errors": []
     },
     {
       "detailPages": 0,
@@ -439,10 +437,10 @@
       "name": "Turismo Trentino-Alto Adige",
       "found": 0,
       "pages": 10,
-      "structured": 5,
-      "rejected": 5,
+      "structured": 8,
+      "rejected": 8,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 5
+        "comune mancante o ambiguo": 8
       },
       "posters": 0,
       "errors": []
