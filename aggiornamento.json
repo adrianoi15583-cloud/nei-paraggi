@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01T12:31:02.107605+00:00",
-  "total": 738,
+  "date": "2027-01-02T11:25:13.057603+00:00",
+  "total": 713,
   "geographyReference": "7544 denominazioni",
   "posters": 0,
   "regions": {
@@ -10,11 +10,11 @@
     "Campania": 5,
     "Emilia-Romagna": 3,
     "Friuli-Venezia Giulia": 3,
-    "Lazio": 698,
+    "Lazio": 672,
     "Liguria": 0,
     "Lombardia": 4,
     "Marche": 0,
-    "Molise": 1,
+    "Molise": 2,
     "Piemonte": 2,
     "Puglia": 2,
     "Sardegna": 2,
@@ -30,13 +30,13 @@
       "detailPages": 24,
       "enriched": 0,
       "name": "Visit Lazio",
-      "found": 251,
+      "found": 237,
       "pages": 24,
-      "structured": 419,
-      "rejected": 95,
+      "structured": 418,
+      "rejected": 115,
       "rejectionReasons": {
-        "comune mancante o ambiguo": 48,
-        "evento passato": 46,
+        "comune mancante o ambiguo": 51,
+        "evento passato": 63,
         "intervallo non valido": 1
       },
       "posters": 0,
@@ -46,12 +46,12 @@
       "detailPages": 24,
       "enriched": 46,
       "name": "DiZona",
-      "found": 22,
+      "found": 23,
       "pages": 24,
-      "structured": 35,
-      "rejected": 1,
+      "structured": 29,
+      "rejected": 2,
       "rejectionReasons": {
-        "evento passato": 1
+        "evento passato": 2
       },
       "posters": 0,
       "errors": []
@@ -69,12 +69,12 @@
       "errors": []
     },
     {
-      "detailPages": 24,
-      "enriched": 90,
+      "detailPages": 18,
+      "enriched": 88,
       "name": "Lazio Eventi",
-      "found": 11,
+      "found": 31,
       "pages": 24,
-      "structured": 11,
+      "structured": 31,
       "rejected": 0,
       "rejectionReasons": {},
       "posters": 0,
@@ -121,8 +121,8 @@
       "errors": []
     },
     {
-      "detailPages": 2,
-      "enriched": 27,
+      "detailPages": 3,
+      "enriched": 28,
       "name": "Sagre Autentiche",
       "found": 22,
       "pages": 24,
@@ -161,14 +161,16 @@
       ]
     },
     {
-      "detailPages": 8,
+      "detailPages": 7,
       "enriched": 8,
       "name": "Sagritaly",
-      "found": 3,
+      "found": 4,
       "pages": 24,
-      "structured": 3,
-      "rejected": 0,
-      "rejectionReasons": {},
+      "structured": 5,
+      "rejected": 1,
+      "rejectionReasons": {
+        "evento passato": 1
+      },
       "posters": 0,
       "errors": [
         "<urlopen error timed out>"
